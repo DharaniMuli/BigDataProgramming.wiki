@@ -15,7 +15,9 @@ The following steps were performed to complete the exercise
 4) Finally using Hue we displayed the data.
 
 **Learning Outcomes**
-1) Cloude
+1) Understood the importance of cloudera.
+2) Hue is one of the new technologies that we heard of in this exercise.
+3) Executed HDFS commands
 
 **Team:**
 1) Dharani Muli
