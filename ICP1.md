@@ -34,7 +34,7 @@ The following steps were performed to complete the exercise
 
 ![](https://raw.githubusercontent.com/DharaniMuli/BigDataProgramming/master/images/hue.JPG)
 
-**Learning Outcomes**
+**My Learning Outcomes**
 1) Understood the importance of cloudera.
 2) Hue is one of the new technologies that we heard of in this exercise.
 3) Executed HDFS commands
@@ -43,12 +43,5 @@ The following steps were performed to complete the exercise
 1) Dharani Muli
 2) Chakra Pavan Kumar Kota
 3) Teja Devarapalli
-
-**Team Contribution:**
-1) Dharani Muli - Installed IntelliJ, Cloudera and performed the ICP
-2) Chakra Pavan Kumar Kota - Installed IntelliJ, Cloudera and performed the ICP
-3) Teja Devarapalli - Installed IntelliJ, Cloudera and performed the ICP
-
-Every one in the team contributed to create this wiki.
 
 
