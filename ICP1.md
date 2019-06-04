@@ -47,3 +47,5 @@ The following steps were performed to complete the exercise
 Wiki Links:
 
 https://github.com/Tejadevarapalli/bigdataprogramming/wiki
+
+https://github.com/pavankotas/BigDataProgramming/wiki/ICP1
