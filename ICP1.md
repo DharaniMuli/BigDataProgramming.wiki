@@ -44,6 +44,6 @@ The following steps were performed to complete the exercise
 2) Chakra Pavan Kumar Kota
 3) Teja Devarapalli
 
-Wiki:
+Wiki Links:
 
 https://github.com/Tejadevarapalli/bigdataprogramming/wiki
