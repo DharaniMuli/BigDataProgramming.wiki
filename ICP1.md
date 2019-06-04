@@ -6,6 +6,13 @@ As part of the exercise we installed the following tools for the Big data progra
 1) Cloudera setup
 2) IntelliJ Community edition
 
+Downloaded in Cloudera
+![](https://raw.githubusercontent.com/DharaniMuli/BigDataProgramming/master/images/intellij.JPG)
+
+Downloaded in LocalRepository
+![](https://raw.githubusercontent.com/DharaniMuli/BigDataProgramming/master/images/intellij%20localsystem.JPG)
+
+
 **Exercise:**
 
 The following steps were performed to complete the exercise
