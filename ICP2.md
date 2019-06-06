@@ -58,8 +58,6 @@
 
 ## Limitations:
 1. Received errors for java version but solved by updating pom.xml file.
-## References:
-https://hadoop.apache.org/docs/r1.2.1/mapred_tutorial.html
 
 ## My Learning Outcomes
 
@@ -67,10 +65,13 @@ Today's class helped me to learning writing map-reduce in the java and also lear
 
 ## Team:
 
-Dharani Muli
-Chakra Pavan Kumar Kota
-Teja Devarapalli
+* Dharani Muli
+* Chakra Pavan Kumar Kota
+* Teja Devarapalli
 
 ## Wiki Links:
 https://github.com/Tejadevarapalli/bigdataprogramming/wiki
 https://github.com/pavankotas/BigDataProgramming/wiki
+
+## References:
+https://hadoop.apache.org/docs/r1.2.1/mapred_tutorial.html
