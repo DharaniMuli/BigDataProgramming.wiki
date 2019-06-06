@@ -43,6 +43,15 @@
 
 ![](https://raw.githubusercontent.com/DharaniMuli/BigDataProgramming/master/ICP-2/Images/inputoutputs.PNG)
 
+**Hdfs output files:**
+
+![](https://raw.githubusercontent.com/DharaniMuli/BigDataProgramming/master/ICP-2/Images/hdfswordcount.PNG)
+
+![](https://raw.githubusercontent.com/DharaniMuli/BigDataProgramming/master/ICP-2/Images/hdfsevenoutput.PNG)
+
+![](https://raw.githubusercontent.com/DharaniMuli/BigDataProgramming/master/ICP-2/Images/hdfsoddoutput.PNG)
+
+
 ## Configurations/ steps followed:
 1. Opened intelliJ in cloud era using command "./idea.sh" by moving into bin folder of the intelliJ.
 2. Opened code given by instructor.
