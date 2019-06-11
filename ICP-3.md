@@ -64,4 +64,6 @@ https://github.com/Tejadevarapalli/bigdataprogramming/wiki
 https://github.com/pavankotas/BigDataProgramming/wiki
 
 ## References:
-https://hadoop.apache.org/docs/r1.2.1/mapred_tutorial.html
+https://archive.cloudera.com/cdh5/cdh/5/hadoop/hadoop-project-dist/hadoop-hdfs/HDFSCommands.html
+
+https://highlyscalable.wordpress.com/2012/02/01/mapreduce-patterns/
