@@ -35,7 +35,7 @@
 
 ### Queries:
 
-![](https://raw.githubusercontent.com/DharaniMuli/BigDataProgramming/master/ICP-4/Images/Part1Query.PNG)
+![](https://raw.githubusercontent.com/DharaniMuli/BigDataProgramming/master/ICP-4/Images/Part1Query.png)
 
 
 ### Results:
