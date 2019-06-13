@@ -31,7 +31,7 @@
 1. Total amount  of petrol in volume  sold by every distributor.
 2. Which are the top 10 distributors ID’s for selling petrol and also display the amount of petrol sold in volume by them individually.
 3. Find real life 10 distributor name who sold petrol in the least amount.
-4.List all distributors who have this difference, along with the year and the difference which they have in that year.
+4. List all distributors who have this difference, along with the year and the difference which they have in that year.
 
 ### Queries:
 
