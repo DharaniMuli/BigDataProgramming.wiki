@@ -63,15 +63,15 @@
 
 ### Results:
 
-![](https://raw.githubusercontent.com/DharaniMuli/BigDataProgramming/master/ICP-4/Images/Olympic1.png)
+![](https://raw.githubusercontent.com/DharaniMuli/BigDataProgramming/master/ICP-4/Images/Olympic1.jpg)
 
-![](https://raw.githubusercontent.com/DharaniMuli/BigDataProgramming/master/ICP-4/Images/Olympic2.png)
+![](https://raw.githubusercontent.com/DharaniMuli/BigDataProgramming/master/ICP-4/Images/Olympic2.jpg)
 
-![](https://raw.githubusercontent.com/DharaniMuli/BigDataProgramming/master/ICP-4/Images/Olympic3.png)
+![](https://raw.githubusercontent.com/DharaniMuli/BigDataProgramming/master/ICP-4/Images/Olympic3.jpg)
 
-![](https://raw.githubusercontent.com/DharaniMuli/BigDataProgramming/master/ICP-4/Images/Olympic4.png)
+![](https://raw.githubusercontent.com/DharaniMuli/BigDataProgramming/master/ICP-4/Images/Olympic4.jpg)
 
-![](https://raw.githubusercontent.com/DharaniMuli/BigDataProgramming/master/ICP-4/Images/Olympic5.png)
+![](https://raw.githubusercontent.com/DharaniMuli/BigDataProgramming/master/ICP-4/Images/Olympic5.jpg)
 
 
 ## Bonus Question:
