@@ -55,6 +55,7 @@
 2. Number of medals India won year wise.
 3. Total number of medals each country won display the name along with total medals.
 4. Number of gold medals each country won.
+5. Which country got medals for Shooting, year wise classification.
 
 ### Queries:
 
