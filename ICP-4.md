@@ -2,8 +2,8 @@
 
 ## Problem Statements:
 
-1.Create Hive Tables and Perform Queries for Use Case based on Petrol Data.
-2.Create Hive Tables and Perform Queries for Use Case based on Olympics Data.
+1. Create Hive Tables and Perform Queries for Use Case based on Petrol Data.
+2. Create Hive Tables and Perform Queries for Use Case based on Olympics Data.
 
 ## Features:
 
