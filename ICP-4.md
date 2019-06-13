@@ -99,8 +99,8 @@ This lesson given me basic idea of Hive, its architecture and how HQL works. Gai
 * Teja Devarapalli
 
 ## Wiki Links:
-https://github.com/Tejadevarapalli/bigdataprogramming/wiki
 https://github.com/pavankotas/BigDataProgramming/wiki/ICP4
+https://github.com/Tejadevarapalli/bigdataprogramming/wiki/ICP4
 
 ## References:
 * https://www.ukdataservice.ac.uk/media/604456/hiveworkshoppractical.pdf
