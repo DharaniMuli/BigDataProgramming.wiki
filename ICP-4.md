@@ -40,13 +40,13 @@
 
 ### Results:
 
-![](https://raw.githubusercontent.com/DharaniMuli/BigDataProgramming/master/ICP-4/Images/Petrol1.PNG)
+![](https://raw.githubusercontent.com/DharaniMuli/BigDataProgramming/master/ICP-4/Images/Petrol1.png)
 
-![](https://raw.githubusercontent.com/DharaniMuli/BigDataProgramming/master/ICP-4/Images/Petrol2.PNG)
+![](https://raw.githubusercontent.com/DharaniMuli/BigDataProgramming/master/ICP-4/Images/Petrol2.png)
 
-![](https://raw.githubusercontent.com/DharaniMuli/BigDataProgramming/master/ICP-4/Images/Petrol3.PNG)
+![](https://raw.githubusercontent.com/DharaniMuli/BigDataProgramming/master/ICP-4/Images/Petrol3.png)
 
-![](https://raw.githubusercontent.com/DharaniMuli/BigDataProgramming/master/ICP-4/Images/Petrol4.PNG)
+![](https://raw.githubusercontent.com/DharaniMuli/BigDataProgramming/master/ICP-4/Images/Petrol4.png)
 
 
 ### Olympic Data Queries:
@@ -58,20 +58,20 @@
 
 ### Queries:
 
-![](https://raw.githubusercontent.com/DharaniMuli/BigDataProgramming/master/ICP-4/Images/Part2Query.PNG)
+![](https://raw.githubusercontent.com/DharaniMuli/BigDataProgramming/master/ICP-4/Images/Part2Query.png)
 
 
 ### Results:
 
-![](https://raw.githubusercontent.com/DharaniMuli/BigDataProgramming/master/ICP-4/Images/Olympic1.PNG)
+![](https://raw.githubusercontent.com/DharaniMuli/BigDataProgramming/master/ICP-4/Images/Olympic1.png)
 
-![](https://raw.githubusercontent.com/DharaniMuli/BigDataProgramming/master/ICP-4/Images/Olympic2.PNG)
+![](https://raw.githubusercontent.com/DharaniMuli/BigDataProgramming/master/ICP-4/Images/Olympic2.png)
 
-![](https://raw.githubusercontent.com/DharaniMuli/BigDataProgramming/master/ICP-4/Images/Olympic3.PNG)
+![](https://raw.githubusercontent.com/DharaniMuli/BigDataProgramming/master/ICP-4/Images/Olympic3.png)
 
-![](https://raw.githubusercontent.com/DharaniMuli/BigDataProgramming/master/ICP-4/Images/Olympic4.PNG)
+![](https://raw.githubusercontent.com/DharaniMuli/BigDataProgramming/master/ICP-4/Images/Olympic4.png)
 
-![](https://raw.githubusercontent.com/DharaniMuli/BigDataProgramming/master/ICP-4/Images/Olympic5.PNG)
+![](https://raw.githubusercontent.com/DharaniMuli/BigDataProgramming/master/ICP-4/Images/Olympic5.png)
 
 
 ## Bonus Question:
