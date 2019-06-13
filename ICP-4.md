@@ -76,11 +76,11 @@
 
 
 ## Bonus Question:
-1. Split the Petrol or Olympics Data into 2 tables
+**1. Splitted the Petrol Data into 2 tables**
 
 ![](https://raw.githubusercontent.com/DharaniMuli/BigDataProgramming/master/ICP-4/Images/3.PNG)
 
-2.Performed Join Operation on the Data. In order to join I have created unique id for 2 table using "row_number() over()" command.
+**2.Performed Join Operation on the Data. In order to join I have created unique id for 2 table using "row_number() over()" command.**
 
 ![](https://raw.githubusercontent.com/DharaniMuli/BigDataProgramming/master/ICP-4/Images/4.PNG)
 
