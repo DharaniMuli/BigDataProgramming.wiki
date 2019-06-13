@@ -8,7 +8,16 @@
 ## Features:
 
 * Loaded Data into HDFS using Hive Query "LOAD".
+![](https://raw.githubusercontent.com/DharaniMuli/BigDataProgramming/master/ICP-4/Images/6.PNG)
+
+![](https://raw.githubusercontent.com/DharaniMuli/BigDataProgramming/master/ICP-4/Images/7.PNG)
+
 * Created Table using HQL.
+
+![](https://raw.githubusercontent.com/DharaniMuli/BigDataProgramming/master/ICP-4/Images/1.PNG)
+
+![](https://raw.githubusercontent.com/DharaniMuli/BigDataProgramming/master/ICP-4/Images/2.PNG)
+
 * Extracted data using queries from Petrol Data and Olympics Data.
 
 
@@ -24,7 +33,21 @@
 3. Find real life 10 distributor name who sold petrol in the least amount.
 4.List all distributors who have this difference, along with the year and the difference which they have in that year.
 
-image
+### Queries:
+
+![](https://raw.githubusercontent.com/DharaniMuli/BigDataProgramming/master/ICP-4/Images/Part1Query.PNG)
+
+
+### Results:
+
+![](https://raw.githubusercontent.com/DharaniMuli/BigDataProgramming/master/ICP-4/Images/Petrol1.PNG)
+
+![](https://raw.githubusercontent.com/DharaniMuli/BigDataProgramming/master/ICP-4/Images/Petrol2.PNG)
+
+![](https://raw.githubusercontent.com/DharaniMuli/BigDataProgramming/master/ICP-4/Images/Petrol3.PNG)
+
+![](https://raw.githubusercontent.com/DharaniMuli/BigDataProgramming/master/ICP-4/Images/Petrol4.PNG)
+
 
 ### Olympic Data Queries:
 
@@ -33,12 +56,36 @@ image
 3. Total number of medals each country won display the name along with total medals.
 4. Number of gold medals each country won.
 
+### Queries:
 
-Bonus Question:
-1. Split the Petrol or Olympics Data and perform a meaningful Join Operation on the Data.
-2.Use where clause as condition in both Data
+![](https://raw.githubusercontent.com/DharaniMuli/BigDataProgramming/master/ICP-4/Images/Part2Query.PNG)
 
 
+### Results:
+
+![](https://raw.githubusercontent.com/DharaniMuli/BigDataProgramming/master/ICP-4/Images/Olympic1.PNG)
+
+![](https://raw.githubusercontent.com/DharaniMuli/BigDataProgramming/master/ICP-4/Images/Olympic2.PNG)
+
+![](https://raw.githubusercontent.com/DharaniMuli/BigDataProgramming/master/ICP-4/Images/Olympic3.PNG)
+
+![](https://raw.githubusercontent.com/DharaniMuli/BigDataProgramming/master/ICP-4/Images/Olympic4.PNG)
+
+![](https://raw.githubusercontent.com/DharaniMuli/BigDataProgramming/master/ICP-4/Images/Olympic5.PNG)
+
+
+## Bonus Question:
+1. Split the Petrol or Olympics Data into 2 tables
+
+![](https://raw.githubusercontent.com/DharaniMuli/BigDataProgramming/master/ICP-4/Images/3.PNG)
+
+2.Performed Join Operation on the Data. In order to join I have created unique id for 2 table using "row_number() over()" command.
+
+![](https://raw.githubusercontent.com/DharaniMuli/BigDataProgramming/master/ICP-4/Images/4.PNG)
+
+### Result:
+
+![](https://raw.githubusercontent.com/DharaniMuli/BigDataProgramming/master/ICP-4/Images/5.PNG)
 
 ## My Learning Outcomes
 
@@ -52,7 +99,7 @@ This lesson given me basic idea of Hive, its architecture and how HQL works. Gai
 
 ## Wiki Links:
 https://github.com/Tejadevarapalli/bigdataprogramming/wiki
-https://github.com/pavankotas/BigDataProgramming/wiki
+https://github.com/pavankotas/BigDataProgramming/wiki/ICP4
 
 ## References:
 * https://www.ukdataservice.ac.uk/media/604456/hiveworkshoppractical.pdf
