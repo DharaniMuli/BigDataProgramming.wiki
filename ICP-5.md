@@ -76,6 +76,25 @@ _**7. Now we can view the table which is exported using sqoop.**_
 
 ## Part-3
 
+_**1. From the dataset provided I have used the shakespeare dataset for querying**_
+
+![](https://raw.githubusercontent.com/DharaniMuli/BigDataProgramming/master/ICP-5/Images/part-3/1.png)
+
+_**2. Created tables that loads the dataset and saves the content as words.**_
+
+![](https://raw.githubusercontent.com/DharaniMuli/BigDataProgramming/master/ICP-5/Images/part-3/2.png)
+
+![](https://raw.githubusercontent.com/DharaniMuli/BigDataProgramming/master/ICP-5/Images/part-3/3.png)
+
+_**3. I have used the compute statistics functionality provided in hive. This will return the word_count table stats.**_
+
+![](https://raw.githubusercontent.com/DharaniMuli/BigDataProgramming/master/ICP-5/Images/part-3/4.png)
+
+_**4. A pattern match is applied to the "word_Count" table using HQL.**_
+
+![](https://raw.githubusercontent.com/DharaniMuli/BigDataProgramming/master/ICP-5/Images/part-3/6.png)
+
+
 ## My Learning Outcomes
 What is sqoop and how it works.During this ICP exercise I understood how to import and export from external structured databases into HDFS or related data stores like Hive.
 
