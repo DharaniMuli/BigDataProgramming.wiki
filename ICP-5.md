@@ -8,29 +8,64 @@
 
 ## Part-1:
 ### Configurations/ steps followed:
-1. Opened Sql command line using command "mysql-u root -p" and it will ask for password and the password is  "cloudera"
-2. Created Database "ICP5" .
-3. Now created table name "BigDataClass" and inserted 3 rows.
-4. Now using below import command of sqoop, I imported Data into Hadoop.
-5. Table data got saved in the Hadoop.
-6. Now truncated the same table so that I can export the same data again back to same table from hadoop using sqoop export command.
-7. Now we can view the table which is exported using sqoop.
+_**1. Opened Sql command line using command "mysql-u root -p" and it will ask for password and the password is  "cloudera"**._
+
+_****2. Created Database "ICP5"****_
+
+![](https://raw.githubusercontent.com/DharaniMuli/BigDataProgramming/master/ICP-5/Images/part-1/1.PNG)
+
+![](https://raw.githubusercontent.com/DharaniMuli/BigDataProgramming/master/ICP-5/Images/part-1/2.PNG)
+
+
+_**3. Now created table name "BigDataClass" and inserted 3 rows.**_
+
+![](https://raw.githubusercontent.com/DharaniMuli/BigDataProgramming/master/ICP-5/Images/part-1/3.PNG)
+
+![](https://raw.githubusercontent.com/DharaniMuli/BigDataProgramming/master/ICP-5/Images/part-1/4.PNG)
+
+_**4. Now using below import command of sqoop, I imported Data into Hadoop.**_
+
+![](https://raw.githubusercontent.com/DharaniMuli/BigDataProgramming/master/ICP-5/Images/part-1/5.PNG)
+
+![](https://raw.githubusercontent.com/DharaniMuli/BigDataProgramming/master/ICP-5/Images/part-1/6.PNG)
+
+_**5. Table data got saved in the Hadoop.**_
+
+![](https://raw.githubusercontent.com/DharaniMuli/BigDataProgramming/master/ICP-5/Images/part-1/7.PNG)
+
+_**6. Now truncated the same table so that I can export the same data again back to same table from hadoop using sqoop export command.**_
+
+![](https://raw.githubusercontent.com/DharaniMuli/BigDataProgramming/master/ICP-5/Images/part-1/8.PNG)
+
+![](https://raw.githubusercontent.com/DharaniMuli/BigDataProgramming/master/ICP-5/Images/part-1/9.PNG)
+
+![](https://raw.githubusercontent.com/DharaniMuli/BigDataProgramming/master/ICP-5/Images/part-1/10.PNG)
+
+_**7. Now we can view the table which is exported using sqoop.**_
+
+![](https://raw.githubusercontent.com/DharaniMuli/BigDataProgramming/master/ICP-5/Images/part-1/11.PNG)
 
 
 ## Part-2:
 ### Configurations/ steps followed:
-1. Opened sql command line using command "mysql-u root -p" and it will ask for password and the password is  "cloudera"
-2. Created Database "ICP5" .
-3. Now created another table name "BigDataClass2" and inserted 3 rows.
-4. Now using below import command of sqoop, I imported Data into Hive.
-5. Table data got saved in the Hive.
-6. Now truncated the same table so that I can export the same data again back to same table from Hive using sqoop export command.
-7. Now we can view the table which is exported using sqoop.
+_**1. Opened sql command line using command "mysql-u root -p" and it will ask for password and the password is  "cloudera"**_
+
+_**2. Created Database "ICP5" .**_
+
+_**3. Now created another table name "BigDataClass2" and inserted 3 rows.**_
+
+_**4. Now using below import command of sqoop, I imported Data into Hive.**_
+
+_**5. Table data got saved in the Hive.**_
+
+_**6. Now truncated the same table so that I can export the same data again back to same table from Hive using sqoop export command.**_
+
+_**7. Now we can view the table which is exported using sqoop.**_
 
 ## Part-3
 
 ## My Learning Outcomes
-I got the brief of sqoop and During this ICP exercise I understood how to import and export from external structured databases into HDFS or related data stores like Hive.
+What is sqoop and how it works.During this ICP exercise I understood how to import and export from external structured databases into HDFS or related data stores like Hive.
 
 ## Team:
 
