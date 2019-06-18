@@ -62,6 +62,18 @@ _**6. Now truncated the same table so that I can export the same data again back
 
 _**7. Now we can view the table which is exported using sqoop.**_
 
+![](https://raw.githubusercontent.com/DharaniMuli/BigDataProgramming/master/ICP-5/Images/part-2/1.png)
+
+![](https://raw.githubusercontent.com/DharaniMuli/BigDataProgramming/master/ICP-5/Images/part-2/2.png)
+
+![](https://raw.githubusercontent.com/DharaniMuli/BigDataProgramming/master/ICP-5/Images/part-2/3.png)
+
+![](https://raw.githubusercontent.com/DharaniMuli/BigDataProgramming/master/ICP-5/Images/part-2/4.png)
+
+![](https://raw.githubusercontent.com/DharaniMuli/BigDataProgramming/master/ICP-5/Images/part-2/5.png)
+
+![](https://raw.githubusercontent.com/DharaniMuli/BigDataProgramming/master/ICP-5/Images/part-2/6.png)
+
 ## Part-3
 
 ## My Learning Outcomes
