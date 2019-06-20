@@ -9,66 +9,79 @@
 ### Configurations/ steps followed:
 _**1. Do the required below configuration to run the solr**._
 
-1
+![](https://raw.githubusercontent.com/DharaniMuli/BigDataProgramming/master/ICP-6/Images/1.PNG)
 
 _****2. A log file got created "ICP5"****_
 
-2
+![](https://raw.githubusercontent.com/DharaniMuli/BigDataProgramming/master/ICP-6/Images/2.PNG)
 
-3
+![](https://raw.githubusercontent.com/DharaniMuli/BigDataProgramming/master/ICP-6/Images/3.PNG)
 
 
 _**3. Written below quires on the book.csv data**_
 
 1. Fetching all the data
 
-1
+![](https://raw.githubusercontent.com/DharaniMuli/BigDataProgramming/master/ICP-6/Images/Q1/1.PNG)
 
 2. searching with game as a word
 
-2-1
+![](https://raw.githubusercontent.com/DharaniMuli/BigDataProgramming/master/ICP-6/Images/Q1/2-1.PNG)
 
-2-2
+![](https://raw.githubusercontent.com/DharaniMuli/BigDataProgramming/master/ICP-6/Images/Q1/2-2.PNG)
 
 3. Search specifically with author under the game search results
 
-3
+![](https://raw.githubusercontent.com/DharaniMuli/BigDataProgramming/master/ICP-6/Images/Q1/3.PNG)
 
 4. Search with partial filtering "instock:false"
 
-4
+![](https://raw.githubusercontent.com/DharaniMuli/BigDataProgramming/master/ICP-6/Images/Q1/4.PNG)
+
 5. Filtering only first 2 rows from the "instock:false" result
 
-5
+![](https://raw.githubusercontent.com/DharaniMuli/BigDataProgramming/master/ICP-6/Images/Q1/5.PNG)
 
 6. Descending order
 
-6
+![](https://raw.githubusercontent.com/DharaniMuli/BigDataProgramming/master/ICP-6/Images/Q1/6.PNG)
 
-7. 
+![](https://raw.githubusercontent.com/DharaniMuli/BigDataProgramming/master/ICP-6/Images/Q1/6-1.PNG)
 
 
 _**3. Written below quires on the film.csv data**_
 
+![](https://raw.githubusercontent.com/DharaniMuli/BigDataProgramming/master/ICP-6/Images/Q2/1.png)
 
+![](https://raw.githubusercontent.com/DharaniMuli/BigDataProgramming/master/ICP-6/Images/Q2/2.png)
+
+![](https://raw.githubusercontent.com/DharaniMuli/BigDataProgramming/master/ICP-6/Images/Q2/3.png)
+
+![](https://raw.githubusercontent.com/DharaniMuli/BigDataProgramming/master/ICP-6/Images/Q2/4.png)
+
+![](https://raw.githubusercontent.com/DharaniMuli/BigDataProgramming/master/ICP-6/Images/Q2/5.png)
 
 ### Written bonus queries on book.csv file:
 
 _**Fuzzy Search : Fuzzy searches discover terms that are similar to a specified term without necessarily being an exact match. To perform a fuzzy search, we use the tilde ~ symbol at the end of a single-word term. **_
 
-image 1
+![](https://raw.githubusercontent.com/DharaniMuli/BigDataProgramming/master/ICP-6/Images/Credit/Fuzzy.PNG)
 
 _**2. Proximity Search: A proximity search looks for terms that are within a specific distance from one another. To perform a proximity search, add the tilde character ~ and a numeric value to the end of a search phrase.**_
 
-image2
+![](https://raw.githubusercontent.com/DharaniMuli/BigDataProgramming/master/ICP-6/Images/Credit/Fuzzy1.PNG)
 
 _**3. WildCard Search: matches zero or more sequential characters.**_
 
-image3
+![](https://raw.githubusercontent.com/DharaniMuli/BigDataProgramming/master/ICP-6/Images/Credit/Wild1.PNG)
+
+![](https://raw.githubusercontent.com/DharaniMuli/BigDataProgramming/master/ICP-6/Images/Credit/Wild2.PNG)
 
 _**4. Boolean Search: Requires both terms on either side of the Boolean operator to be present for a match.**_
 
-images
+![](https://raw.githubusercontent.com/DharaniMuli/BigDataProgramming/master/ICP-6/Images/Credit/Bool.PNG)
+
+![](https://raw.githubusercontent.com/DharaniMuli/BigDataProgramming/master/ICP-6/Images/Credit/Bool1.PNG)
 
 
 ## My Learning Outcomes
