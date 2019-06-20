@@ -86,7 +86,8 @@ _**4. Boolean Search: Requires both terms on either side of the Boolean operator
 
 
 ## My Learning Outcomes
-What is sqoop and how it works.During this ICP exercise I understood how to import and export from external structured databases into HDFS or related data stores like Hive.
+
+Solr is a rich, flexible set of features for search. Today I understood how to query and search the given data.The search result seemed to be very fast due to its indexing mechanism.
 
 ## Team:
 
