@@ -5,12 +5,16 @@
 
 
 ## Introduction
-Main aim for this lab assignment is to understand the concepts of hadoop - map reduce and also implementing a map reduce algorithm to find the mutual friends. The second part deals with comparison of Hbase and Cassandra based on a use case and user own data set.
+Main aim for this lab assignment is to understand the concepts of hadoop - map reduce and also implementing a map reduce algorithm to find the mutual friends, Counting&Summing. The second part deals with queries of Hive and Solr based on a use case and user own data set.
+
+Find our links below:
+*  Source Code: Click Here (https://github.com/DharaniMuli/BigDataProgramming/tree/master/LAB1)
+*  Video Link : Click Here
 
 # 1.Find mutual friends in the Facebook 
 
 **Source Code** : Click Here
-**Video/Demo ** : Click Here
+
 
 
 ## Objective:
