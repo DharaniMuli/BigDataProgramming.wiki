@@ -8,14 +8,10 @@
 Main aim for this lab assignment is to understand the concepts of hadoop - map reduce and also implementing a map reduce algorithm to find the mutual friends, Counting&Summing. The second part deals with queries of Hive and Solr based on a use case and user own data set.
 
 Find our links below:
-*  Source Code: Click Here (https://github.com/DharaniMuli/BigDataProgramming/tree/master/LAB1)
-*  Video Link : Click Here
+*  Source Code: [Click Here](https://github.com/DharaniMuli/BigDataProgramming/tree/master/LAB1)
+*  Video Link : [Click Here](https://github.com/DharaniMuli/BigDataProgramming/tree/master/LAB1)
 
-# 1.Find mutual friends in the Facebook 
-
-**Source Code** : Click Here
-
-
+# Part-1)Find mutual friends in the Facebook 
 
 ## Objective:
 1. Implement MapReduce algorithm for finding Facebook common friends problem and run the MapReduce job on Apache Hadoop. 
@@ -32,9 +28,10 @@ Then in map phase find the mutual friends of two people, sort and Group them bas
 
 ### Workflow:
 **Mapper:**
-Create a mapper class as shown in the code snippet below. Each line will be an argument to a mapper. For every friend in the list of friends, the mapper will output a key-value pair. The key will be a friend along with the person. The value will be the list of friends. The key will be sorted so that the friends are in order, causing all pairs of friends to go to the same reducer. This is hard to explain with text, so let’s just do it and see if you can see the pattern. After all the mappers are done running, you’ll have a list like this:
+Created mapper class as show in the below image where in each line will be considered as a argument to a mapper. For every friend in the given friends, the map function will generate key-value pair.The key will be a friend and the value will be the list of his/her friends. The key will be sorted so that the friends will be in order, which sends all pairs of friends to go as a input to same reducer.
 
-map code image
+
+![](https://raw.githubusercontent.com/DharaniMuli/BigDataProgramming/master/LAB1/images/Part-1/2.JPG)
 
 
 **Reducer:**
@@ -42,24 +39,61 @@ map code image
 Each line will be passed as an argument to a reducer. The reduce function will simply intersect the lists of values and output the same key with the result of the intersection. For example, reduce((A B) -> (A C D E) (B C D)) will output (A B) : (C D) and means that friends A and B have C and D as common friends.
 
 
-Reduce code image
+![](https://raw.githubusercontent.com/DharaniMuli/BigDataProgramming/master/LAB1/images/Part-1/3.JPG)
 
-A main method which acts as a driver to set mapper and reducer class which takes the input and produces the output.
 
-main code image
+This is the main method which acts as a driver to set mapper and reducer class which takes the input and produces the output.
+
+![](https://raw.githubusercontent.com/DharaniMuli/BigDataProgramming/master/LAB1/images/Part-1/1.JPG)
+
+**Commands:**
+![](https://raw.githubusercontent.com/DharaniMuli/BigDataProgramming/master/LAB1/images/Part-1/3-1.JPG)
+
+![](https://raw.githubusercontent.com/DharaniMuli/BigDataProgramming/master/LAB1/images/Part-1/3-2.JPG)
+
+![](https://raw.githubusercontent.com/DharaniMuli/BigDataProgramming/master/LAB1/images/Part-1/4-2.JPG)
+
+![](https://raw.githubusercontent.com/DharaniMuli/BigDataProgramming/master/LAB1/images/Part-1/4-3.JPG)
 
 **Input:**
 
-image
+![](https://raw.githubusercontent.com/DharaniMuli/BigDataProgramming/master/LAB1/images/Part-1/4.JPG)
+
+![](https://raw.githubusercontent.com/DharaniMuli/BigDataProgramming/master/LAB1/images/Part-1/4-1.JPG)
 
 **Output:**
-image
 
-Evaluation
-Hadoop map reduce is very efficient in finding the common/mutual friends of two users when their list of friends are grouped together and filtered using reduce operation
+![](https://raw.githubusercontent.com/DharaniMuli/BigDataProgramming/master/LAB1/images/Part-1/5.JPG)
 
-Conclusion
-Representing the mutual friends problem using the map reduce diagram 
+![](https://raw.githubusercontent.com/DharaniMuli/BigDataProgramming/master/LAB1/images/Part-1/5-1.JPG)
+
+**Evaluation**
+We felt Hadoop map reduce is the best and efficient in identifying mutual friends of two users when their list of friends are grouped together and filtered using reduce operation.
+
+
+# Part-2)Find mutual friends in the Facebook 
+
+## Objective:
+1. Implement Counting and Summing algorithm for 
+
+## Approach:
+
+
+Approch 
+
+## WorkFlow:
+
+flow 
+
+
+**Commands:**
+
+**Input:**
+
+**Output:**
+
+**Evaluation:**
+
 
 # 2. No SQL comparison - Cassandra Vs Hbase
 Introduction
