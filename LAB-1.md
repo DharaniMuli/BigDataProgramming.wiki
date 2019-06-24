@@ -186,9 +186,7 @@ _select publisher,Gender,concat(cast(min(height) as string),'S') height from sup
 
 ![](https://raw.githubusercontent.com/DharaniMuli/BigDataProgramming/master/LAB1/images/Part-3/5.JPG) 
 
-6.
-
-**Query** :
+6. **Query** :
 _select publisher,alignment,count(*) Number from superhero_
 _where publisher is not null and alignment<>'-' group by publisher,alignment_
 
