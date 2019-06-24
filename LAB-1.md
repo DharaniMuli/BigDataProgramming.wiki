@@ -119,14 +119,14 @@ _So here is the generated output:_
 ![](https://raw.githubusercontent.com/DharaniMuli/BigDataProgramming/master/LAB1/images/Part-2/8.JPG)
 
 **Evaluation:**
-
+Map Reduce is the best technique to solve any kind of problem and aggregations in the distributed environment.
 
 # Part-3
 
 Objectives
 a.) Create a Hive Table including Complex Data Typesb.
-b.) Use built-in functions in your queriesc.
-c.) Perform   10   intuitive   questions   in   Dataset  
+b.) Use built-in functions in your queries.
+c.) Perform 10 intuitive questions in Dataset  
 
 ## Approach
 * Loaded Data into HDFS using Hive Query "LOAD".
