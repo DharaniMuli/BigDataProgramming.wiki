@@ -11,7 +11,7 @@ Find our links below:
 *  Source Code: [Click Here](https://github.com/DharaniMuli/BigDataProgramming/tree/master/LAB1)
 *  Video Link : [Click Here](https://github.com/DharaniMuli/BigDataProgramming/tree/master/LAB1)
 
-# Part-1)Find mutual friends in the Facebook 
+# Part-1
 
 ## Objective:
 1. Implement MapReduce algorithm for finding Facebook common friends problem and run the MapReduce job on Apache Hadoop. 
@@ -71,26 +71,52 @@ This is the main method which acts as a driver to set mapper and reducer class w
 We felt Hadoop map reduce is the best and efficient in identifying mutual friends of two users when their list of friends are grouped together and filtered using reduce operation.
 
 
-# Part-2)Find mutual friends in the Facebook 
+# Part-2
 
 ## Objective:
-1. Implement Counting and Summing algorithm for 
+Generate new output file along with word count for each word which is given in the input file.
 
-## Approach:
+## Workflow:
+1. Written mapper which taked given file as input and generates key values pair with "word" and value "1". Here in this mapper function we use StringTokenizer class to breaks strings into tokens and converting each string into lowercase.
+Ex:
+Input file Data: Teja Dharani Pavan arefrom Team7.
+Mapper function Output(key, value):(Teja,1) (Dharani 1) (Pavan,1) (arefrom,1) (Team7,1)
 
+![](https://raw.githubusercontent.com/DharaniMuli/BigDataProgramming/master/LAB1/images/Part-2/2.JPG)
 
-Approch 
+2. Reducer will takes the output from the mapper i.e key-value pairs and does the aggregation of the each word and produce separate file for each word along with word count.
 
-## WorkFlow:
+![](https://raw.githubusercontent.com/DharaniMuli/BigDataProgramming/master/LAB1/images/Part-2/3.JPG)
 
-flow 
+3. This is the main method which acts as a driver to set mapper and reducer class which takes the input and produces the output.
 
+![](https://raw.githubusercontent.com/DharaniMuli/BigDataProgramming/master/LAB1/images/Part-2/1.JPG)
 
 **Commands:**
 
+![](https://raw.githubusercontent.com/DharaniMuli/BigDataProgramming/master/LAB1/images/Part-2/4.JPG)
+
+![](https://raw.githubusercontent.com/DharaniMuli/BigDataProgramming/master/LAB1/images/Part-2/5.JPG)
+
+![](https://raw.githubusercontent.com/DharaniMuli/BigDataProgramming/master/LAB1/images/Part-2/6.JPG)
+
 **Input:**
+Given 2 input files with the same data
+
+
+![](https://raw.githubusercontent.com/DharaniMuli/BigDataProgramming/master/LAB1/images/Part-2/7.JPG)
 
 **Output:**
+Produced separate files for each word and word as 2 because we have given same words in the both input file. 
+Ex: As word "arefrom" existing in 2 input file so the output is arefrom 2.
+
+_Given same file twice as input:_
+
+![](https://raw.githubusercontent.com/DharaniMuli/BigDataProgramming/master/LAB1/images/Part-2/5.JPG)
+
+_So here is the generated output:_
+
+![](https://raw.githubusercontent.com/DharaniMuli/BigDataProgramming/master/LAB1/images/Part-2/8.JPG)
 
 **Evaluation:**
 
