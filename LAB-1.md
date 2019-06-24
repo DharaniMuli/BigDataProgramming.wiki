@@ -123,10 +123,10 @@ Map Reduce is the best technique to solve any kind of problem and aggregations i
 
 # Part-3
 
-Objectives
-a.) Create a Hive Table including Complex Data Typesb.
-b.) Use built-in functions in your queries.
-c.) Perform 10 intuitive questions in Dataset  
+## Objectives:
+1. Create a Hive Table including Complex Data Types.
+1. Use built-in functions in your queries.
+1. Perform 10 intuitive questions in Dataset.
 
 ## Approach
 * Loaded Data into HDFS using Hive Query "LOAD".
