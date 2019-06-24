@@ -129,46 +129,108 @@ Map Reduce is the best technique to solve any kind of problem and aggregations i
 1. Perform 10 intuitive questions in Dataset.
 
 ## Approach
-* Loaded Data into HDFS using Hive Query "LOAD".
-
-Image
-
 * Created Table using HQL and loaded given data using "LOAD" command
 
-Image
+![](https://raw.githubusercontent.com/DharaniMuli/BigDataProgramming/master/LAB1/images/Part-3/create.JPG)
+
+![](https://raw.githubusercontent.com/DharaniMuli/BigDataProgramming/master/LAB1/images/Part-3/herodata.JPG)
+
+![](https://raw.githubusercontent.com/DharaniMuli/BigDataProgramming/master/LAB1/images/Part-3/heropowerdata.JPG)
+
+* Written 10 queries by analyzing loaded data.
 
 ## Queries:
 
-1. Query desc
+1.Query to incorrect data in the given data set.
 
-Image of query
+**Query:** select upper(name) Name,Substr(gender,0,1) Gender,publisher,race from superhero where weight<0 and height<0 and publisher<>'' and gender<>'';
 
-Image of Results
+![](https://raw.githubusercontent.com/DharaniMuli/BigDataProgramming/master/LAB1/images/Part-3/1.JPG)
 
-2. Q2
-3. Q3
-4. 
-5. 
-6. 
-7. 
-8. 
-9. 
+3. Query to find the powers of each and individual character. Only a few powers are included out of 168 columns.
+
+**Query: **
+select b.hero_names,concat_ws(' ',cr,dura,stea,fli,aa,ea) powers from
+(select a.hero_names,nvl(a.cr,'') cr,nvl(a.dura,'') dura
+,nvl(a.stea,'') stea,nvl(a.fli,'') fli,nvl(a.ea,'') ea,
+nvl(a.aa,'') aa
+from (
+select case 
+when lower(cold_resistance)='True' then 'cold_resistance' end  as cr,
+case when lower(durability)='True' then 'durability' end as dura,
+case when lower(stealth)='True' then 'stealth' end as stea,
+case when lower(flight)='true' then 'flight' end as fli,
+case when lower(energy_armor)='true' then 'engery_armor' end as ea,
+case when lower(animal_attributes)='true' then 'animal_attributes' 
+end as aa,hero_names from heropowers) a order by a.hero_names) b 
+
+![](https://raw.githubusercontent.com/DharaniMuli/BigDataProgramming/master/LAB1/images/Part-3/3.JPG) 
+
+
+4. Query to find publisher different characters.
+
+**Query: **
+select publisher,collect_list(name) from superhero  where publisher<>'' group by publisher order by publisher
+
+![](https://raw.githubusercontent.com/DharaniMuli/BigDataProgramming/master/LAB1/images/Part-3/4.JPG) 
+
+5. Query to find max and min height in a publisher hero group by their gender and race
+
+**Query: **
+select a.publisher,a.Gender,a.height from (
+select publisher,Gender,concat(cast(max(height) as string),'H') height from superhero where publisher<>'' and height>0 group by publisher,Gender
+union all
+select publisher,Gender,concat(cast(min(height) as string),'S') height from superhero where publisher<>'' and height>0 group by publisher,Gender) a order by a.publisher,a.gender 
+
+
+![](https://raw.githubusercontent.com/DharaniMuli/BigDataProgramming/master/LAB1/images/Part-3/5.JPG) 
+
+6.
+
+**Query: **
+select publisher,alignment,count(*) Number from superhero
+where publisher is not null and alignment<>'-' group by publisher,alignment
+
+![](https://raw.githubusercontent.com/DharaniMuli/BigDataProgramming/master/LAB1/images/Part-3/6.JPG) 
+
+7. Query to find the max weight with respect to race partitioned by their gender
+
+**Query: **
+select race,gender,max(weight) maxweight from superhero where race<>'-' and gender<>'-' and weight>0 group by race,gender order by race asc 
+
+![](https://raw.githubusercontent.com/DharaniMuli/BigDataProgramming/master/LAB1/images/Part-3/7.JPG) 
+
+8. Query to find the gender count in each race.
+
+**Query: **
+select race,gender,count(*) Total from superhero group by race,gender order by race desc 
+
+![](https://raw.githubusercontent.com/DharaniMuli/BigDataProgramming/master/LAB1/images/Part-3/8.JPG) 
+
+9. Query to find heros who are lacking agility and cold resistance by combining given two data sets.
+
+**Query: **
+select s.name,s.gender,s.skin_color,h.agility,h.cold_resistance from superhero s join heropowers h on s.name=h.hero_names where  
+lower(h.agility)='false' and lower(h.cold_resistance)='false';
+
+![](https://raw.githubusercontent.com/DharaniMuli/BigDataProgramming/master/LAB1/images/Part-3/9.JPG) 
+
 10. 
 
-**Evaluation:**
+**Query: **
 
+select publisher, name, race from superhero where publisher like 'DC%' order by 1
+
+![](https://raw.githubusercontent.com/DharaniMuli/BigDataProgramming/master/LAB1/images/Part-3/10.JPG) 
 
 # Part-4
 
 ## Objectives
-a.) Create a Solr Collection including our own Field Typesb.
-b.) Perform   10   intuitive   questions   in   Dataset   (e.g.:   pattern   recognition,   topic discussion, most important terms, etc.). Use  your innovation to think out of box. Implement atleast 5 nested queries among the 10. 
+a.) Create a Solr Collection including our own Field Types
+b.) Perform   10 intuitive questions in   Dataset   (e.g.: pattern recognition,   topic discussion, most important terms, etc.). Use your innovation to think out of the box. Implement at least 5 nested queries among the 10. 
 c.) Record the time execution for the queries.
 
 ## Approach
-* Loaded Data into HDFS using Hive Query "LOAD".
-
-Image
 
 * Created Table using HQL and loaded given data using "LOAD" command
 
