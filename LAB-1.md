@@ -231,29 +231,58 @@ c.) Record the time execution for the queries.
 
 ## Approach
 
-* Created Table using HQL and loaded given data using "LOAD" command
+* Created table and edited schema in the XML file
+
+![](https://raw.githubusercontent.com/DharaniMuli/BigDataProgramming/master/LAB1/images/Part-4/1.JPG)
+
+![](https://raw.githubusercontent.com/DharaniMuli/BigDataProgramming/master/LAB1/images/Part-4/2.JPG)
+
+* Pushed data into the table 
+
+![](https://raw.githubusercontent.com/DharaniMuli/BigDataProgramming/master/LAB1/images/Part-4/3.JPG)
 
 Image
 
 ## Queries:
 
-1. Query desc
+1. Query Desc
 
-Image of query
+![](https://raw.githubusercontent.com/DharaniMuli/BigDataProgramming/master/LAB1/images/Part-4/4.JPG)
 
-Image of Results
+2. QD
 
-2. Q2
-3. Q3
-4. 
-5. 
-6. 
-7. 
-8. 
-9. 
-10. 
+![](https://raw.githubusercontent.com/DharaniMuli/BigDataProgramming/master/LAB1/images/Part-4/5.JPG)
 
-**Evaluation:**
+3. QD
+
+![](https://raw.githubusercontent.com/DharaniMuli/BigDataProgramming/master/LAB1/images/Part-4/6.JPG)
+4. QD
+
+![](https://raw.githubusercontent.com/DharaniMuli/BigDataProgramming/master/LAB1/images/Part-4/7.JPG)
+
+5. QD
+
+![](https://raw.githubusercontent.com/DharaniMuli/BigDataProgramming/master/LAB1/images/Part-4/8.JPG)
+
+6. QD
+
+![](https://raw.githubusercontent.com/DharaniMuli/BigDataProgramming/master/LAB1/images/Part-4/9.JPG)
+
+7. QD
+
+![](https://raw.githubusercontent.com/DharaniMuli/BigDataProgramming/master/LAB1/images/Part-4/10.JPG)
+
+8. QD
+
+![](https://raw.githubusercontent.com/DharaniMuli/BigDataProgramming/master/LAB1/images/Part-4/11.JPG)
+
+9. QD
+
+![](https://raw.githubusercontent.com/DharaniMuli/BigDataProgramming/master/LAB1/images/Part-4/12.JPG)
+
+10. QD
+
+![](https://raw.githubusercontent.com/DharaniMuli/BigDataProgramming/master/LAB1/images/Part-4/13.JPG)
 
 
 # Conclusion:
@@ -263,3 +292,4 @@ Image of Results
 
 
 # References
+https://www.kaggle.com/claudiodavi/superhero-set/data
