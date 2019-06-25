@@ -1,7 +1,7 @@
 # Team ID :  7
 * Member 1 : Dharani Muli (class ID:17)
 * Member 2 : Chakra Pavan Kumar Kota (class ID:12)
-* Member 3 : Teja Devarapalli (class ID:32)
+* Member 3 : Teja Devarapalli (class ID:33)
 
 
 ## Introduction
