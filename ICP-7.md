@@ -89,7 +89,7 @@ To perform this I have written userdefined function in java programming language
 
 ![](https://raw.githubusercontent.com/DharaniMuli/BigDataProgramming/master/ICP-7/config.PNG)
 
-![](https://raw.githubusercontent.com/DharaniMuli/BigDataProgramming/master/ICP-7/userdefined.PNG)
+![](https://raw.githubusercontent.com/DharaniMuli/BigDataProgramming/master/ICP-7/extracredit/userdefined.PNG)
 
 _Import any data from the given data set and apply the commands given_
 
@@ -111,7 +111,7 @@ _Import any data from the given data set and apply the commands given_
 
 5. Drop keyspace
 
-![](https://raw.githubusercontent.com/DharaniMuli/BigDataProgramming/master/ICP-7/dropkeyspace.PNG)
+![](https://raw.githubusercontent.com/DharaniMuli/BigDataProgramming/master/ICP-7/extracredit/dropkeyspace.PNG)
 
 ## My Learning Outcomes
 
