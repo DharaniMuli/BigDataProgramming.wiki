@@ -296,7 +296,7 @@ Overall, it was a great learning experience and we were able to put all our effo
 
 # Contribution:
 
-In this exercise 3 of us collaborated in a professional way to complete the tasks.
+In this lab, 3 of us collaborated in a professional way to complete the tasks.
 In the initial phase we had an internal meeting to divide the tasks among us and also planned to have followups.
 3 of us sat together and discussed the problems and came out with algorithms for the map reduce. With careful observations and considerations we have come up with best of the 3 algorithms.
 Map reduce has the contributions from each of us as follows:
