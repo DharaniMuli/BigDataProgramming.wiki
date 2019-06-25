@@ -131,11 +131,12 @@ Map Reduce is the best technique to solve any kind of problem and aggregations i
 ## Approach
 * Created Table using HQL and loaded given data using "LOAD" command
 
-![](https://raw.githubusercontent.com/DharaniMuli/BigDataProgramming/master/LAB1/images/Part-3/create.JPG)
+![](https://raw.githubusercontent.com/Tejadevarapalli/bigdataprogramming/master/ICP7/images/capture1.JPG)
 
 ![](https://raw.githubusercontent.com/DharaniMuli/BigDataProgramming/master/LAB1/images/Part-3/herodata.JPG)
 
 ![](https://raw.githubusercontent.com/DharaniMuli/BigDataProgramming/master/LAB1/images/Part-3/heropowerdata.JPG)
+
 
 * Written 10 queries by analyzing loaded data.
 
