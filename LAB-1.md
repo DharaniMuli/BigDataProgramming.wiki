@@ -149,7 +149,8 @@ _select upper(name) Name,Substr(gender,0,1) Gender,publisher,race from superhero
 
 ![](https://raw.githubusercontent.com/DharaniMuli/BigDataProgramming/master/LAB1/images/Part-3/1.JPG)
 2. Query to find null data in race and column created for row number.
-
+**Query**
+select distinct row_number() over(partition by race),race,isnotnull(race),initcap(Alignment) from superhero where race<>'-';
 ![](https://raw.githubusercontent.com/Tejadevarapalli/bigdataprogramming/master/ICP7/images/Capture.JPG)
 
 3. Query to find the powers of each and individual character. Only a few powers are included out of 168 columns.
