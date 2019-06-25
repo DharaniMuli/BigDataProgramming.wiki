@@ -91,7 +91,7 @@ To perform this I have written userdefined function in java programming language
 
 ![](https://raw.githubusercontent.com/DharaniMuli/BigDataProgramming/master/ICP-7/extracredit/userdefined.PNG)
 
-_Import any data from the given data set and apply the commands given_
+_2. Import any data from the given data set and apply the commands given_
 
 1. Performed Update data
 
@@ -128,4 +128,4 @@ I learned how to perform queries usind Cassandra query language (DDL, DML, CQL c
 * https://github.com/Tejadevarapalli/bigdataprogramming/wiki/ICP7
 
 ## References:
-* 
+* http://www.apache.org/dyn/closer.lua/cassandra/3.11.4/apache-cassandra-3.11.4-bin.tar.gz
