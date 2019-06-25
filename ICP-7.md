@@ -81,9 +81,41 @@ _**7.  Performed different queries on the loaded data**_
 ![](https://raw.githubusercontent.com/DharaniMuli/BigDataProgramming/master/ICP-7/Q6.PNG)
 
 
+## Bonus:
+
+_1. Write a query that displays enames with first letter capitalized and all other letters in lowercase and length of enames whose enames start with J, A or N._
+
+To perform this I have written userdefined function in java programming language. Inorder to execute userdefined function we should make "enable_user_defined_functions: true" in he Cassandra configuration file.
+
+![](https://raw.githubusercontent.com/DharaniMuli/BigDataProgramming/master/ICP-7/config.PNG)
+
+![](https://raw.githubusercontent.com/DharaniMuli/BigDataProgramming/master/ICP-7/userdefined.PNG)
+
+_Import any data from the given data set and apply the commands given_
+
+1. Performed Update data
+
+![](https://raw.githubusercontent.com/DharaniMuli/BigDataProgramming/master/ICP-7/updatedtabledata.PNG)
+
+
+2. Drop table column
+
+![](https://raw.githubusercontent.com/DharaniMuli/BigDataProgramming/master/ICP-7/extracredit/drop.PNG)
+
+3. Alter keyspace properties
+
+![](https://raw.githubusercontent.com/DharaniMuli/BigDataProgramming/master/ICP-7/extracredit/Keyspace1.PNG)
+
+![](https://raw.githubusercontent.com/DharaniMuli/BigDataProgramming/master/ICP-7/extracredit/alterkeyspace.PNG)
+
+
+5. Drop keyspace
+
+![](https://raw.githubusercontent.com/DharaniMuli/BigDataProgramming/master/ICP-7/dropkeyspace.PNG)
+
 ## My Learning Outcomes
 
-Solr is a rich, flexible set of features for search. Today I understood how to query and search the given data.The search result seemed to be very fast due to its indexing mechanism.
+I learned how to perform queries usind Cassandra query language (DDL, DML, CQL clauses) and also userdefined function.
 
 ## Team:
 
@@ -92,12 +124,8 @@ Solr is a rich, flexible set of features for search. Today I understood how to q
 * Teja Devarapalli
 
 ## Wiki Links:
-* https://github.com/pavankotas/BigDataProgramming/wiki/ICP6
-* https://github.com/Tejadevarapalli/bigdataprogramming/wiki/ICP6
+* https://github.com/pavankotas/BigDataProgramming/wiki/ICP7
+* https://github.com/Tejadevarapalli/bigdataprogramming/wiki/ICP7
 
 ## References:
-* https://github.com/apache/lucene-solr/blob/master/solr/example/films/films.csv
-* https://github.com/apache/lucene-solr/blob/master/solr/example/exampledocs/books.csv
-* http://www.solrtutorial.com/schema-xml.html
-* https://www.cloudera.com/documentation/enterprise/5-14-x/topics/search_solrctl_ref.html
-* https://lucene.apache.org/solr/guide/6_6/the-standard-query-parser.html
+* 
