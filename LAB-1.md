@@ -256,7 +256,7 @@ Image
 3. This query has not equal and equal filter. The not equal is of gender male which returns females.
 
 ![](https://raw.githubusercontent.com/DharaniMuli/BigDataProgramming/master/LAB1/images/Part-4/6.JPG)
-4. QD
+4. Here teh filtering is done on the heights that are in the range [0-100]
 
 ![](https://raw.githubusercontent.com/DharaniMuli/BigDataProgramming/master/LAB1/images/Part-4/7.JPG)
 
