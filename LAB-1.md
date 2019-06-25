@@ -256,11 +256,11 @@ Image
 3. This query has not equal and equal filter. The not equal is of gender male which returns females.
 
 ![](https://raw.githubusercontent.com/DharaniMuli/BigDataProgramming/master/LAB1/images/Part-4/6.JPG)
-4. Here teh filtering is done on the heights that are in the range [0-100]
+4. Here the filtering is done on the heights that are in the range [0-100]
 
 ![](https://raw.githubusercontent.com/DharaniMuli/BigDataProgramming/master/LAB1/images/Part-4/7.JPG)
 
-5. QD
+5. In the below query OR condition and AND conditions are applied together 
 
 ![](https://raw.githubusercontent.com/DharaniMuli/BigDataProgramming/master/LAB1/images/Part-4/8.JPG)
 
