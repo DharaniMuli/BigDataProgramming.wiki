@@ -9,7 +9,7 @@ Main aim for this lab assignment is to understand the concepts of hadoop - map r
 
 Find our links below:
 *  Source Code: [Click Here](https://github.com/DharaniMuli/BigDataProgramming/tree/master/LAB1)
-*  Video Link : [Click Here](https://github.com/DharaniMuli/BigDataProgramming/tree/master/LAB1)
+*  Video Link : [Click Here](https://www.youtube.com/watch?v=O_rDdNsNYtU&feature=youtu.be)
 
 # Part-1
 
