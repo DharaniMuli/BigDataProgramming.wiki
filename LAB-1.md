@@ -264,11 +264,11 @@ Image
 
 ![](https://raw.githubusercontent.com/DharaniMuli/BigDataProgramming/master/LAB1/images/Part-4/8.JPG)
 
-6. QD
+6. In this query filtering is applied on gender that are Male and weight in the range [0-100] along with OR condition on comics like Marvel
 
 ![](https://raw.githubusercontent.com/DharaniMuli/BigDataProgramming/master/LAB1/images/Part-4/9.JPG)
 
-7. QD
+7. Here we just projected the name column of the dataset on top of the conditions
 
 ![](https://raw.githubusercontent.com/DharaniMuli/BigDataProgramming/master/LAB1/images/Part-4/10.JPG)
 
