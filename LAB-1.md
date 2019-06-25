@@ -253,7 +253,7 @@ Image
 
 ![](https://raw.githubusercontent.com/DharaniMuli/BigDataProgramming/master/LAB1/images/Part-4/5.JPG)
 
-3. QD
+3. This query has not equal and equal filter. The not equal is of gender male which returns females.
 
 ![](https://raw.githubusercontent.com/DharaniMuli/BigDataProgramming/master/LAB1/images/Part-4/6.JPG)
 4. QD
