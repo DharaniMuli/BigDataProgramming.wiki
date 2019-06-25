@@ -272,24 +272,50 @@ Image
 
 ![](https://raw.githubusercontent.com/DharaniMuli/BigDataProgramming/master/LAB1/images/Part-4/10.JPG)
 
-8. QD
+8. In this query  we are projecting a set of columns along with condition to filter publisher: Marvel comic
 
 ![](https://raw.githubusercontent.com/DharaniMuli/BigDataProgramming/master/LAB1/images/Part-4/11.JPG)
 
-9. QD
+9. Here the results are filtered and sorted in asc order after the predicates are applied
 
 ![](https://raw.githubusercontent.com/DharaniMuli/BigDataProgramming/master/LAB1/images/Part-4/12.JPG)
 
-10. QD
+10. Here the fuzzy search is implemented on the table..
 
 ![](https://raw.githubusercontent.com/DharaniMuli/BigDataProgramming/master/LAB1/images/Part-4/13.JPG)
 
 
 # Conclusion:
+This lab exercise gave us solid hands-on experience in working with Mapreduce paradigm, HQL and Solr. We clearly saw the performance improvement in querying when we used Apache Solr. 
 
+Hive QL seemed to be like SQL which is well known language to us. This unleashed the full expressiveness of map reduce tasks in SQL like language.
+
+Map Reduce programming which itself is designed to handled peta byte scale data has been explored as part of this exercise. Though it seemed to be bit tedious when writing map reduce programs at the end it seemed to be fun.
+
+Overall, it was a great learning experience and we were able to put all our effort to achieve the end results.
 
 # Contribution:
 
+In this exercise 3 of us collaborated in a professional way to complete the tasks.
+In the initial phase we had an internal meeting to divide the tasks among us and also planned to have followups.
+3 of us sat together and discussed the problems and came out with algorithms for the map reduce. With careful observations and considerations we have come up with best of the 3 algorithms.
+Map reduce has the contributions from each of us as follows:
+Dharani Muli 40%
+Teja Devarapalli 30%
+pavan Kota 30%
+ 
+HiveQL however has 10 different queries. The task division was done in the following way:
+Dharani Muli 30%
+Teja Devarapalli 40%
+Pavan Kota 30%
+
+Finally, Solr queries was discussed and we came up with 10 different problem statements..
+The task division for this was done as follows:
+Dharani Muli 30%
+Teja Devarapalli 30%
+Pavan Kota 40%
+
+We as a team collaborated well in documenting this wiki.  The division for this is done equally. Everyone in the team has 1/3rd contribution to the documentation of wiki.
 
 # References
 https://www.kaggle.com/claudiodavi/superhero-set/data
