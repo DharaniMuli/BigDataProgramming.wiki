@@ -7,59 +7,78 @@ Use the datasets provided to you in class and create a KEYSPACE with the name â€
 ### Configurations/ steps followed:
 _**1.Before installing Cassandra, we should make sure that we have JDK, python(2.7 version) installed**._
 
-im1
+![](https://raw.githubusercontent.com/DharaniMuli/BigDataProgramming/master/ICP-7/1.PNG)
 
 
 _**2. Download then place the Cassandra in the C folder and install the same**_
 
 Download link : http://www.apache.org/dyn/closer.lua/cassandra/3.11.4/apache-cassandra-3.11.4-bin.tar.gz
 
-im1.1
+![](https://raw.githubusercontent.com/DharaniMuli/BigDataProgramming/master/ICP-7/1.1.PNG)
 
 Set the path:
 
-1.2
-1.3
+![](https://raw.githubusercontent.com/DharaniMuli/BigDataProgramming/master/ICP-7/1.2.PNG)
+
+
+![](https://raw.githubusercontent.com/DharaniMuli/BigDataProgramming/master/ICP-7/1.3.PNG)
 
 _**3. Open Command prompt as a admin and navigate to specific path of Cassandra and run the bath file to start the server**_
 
-2
+![](https://raw.githubusercontent.com/DharaniMuli/BigDataProgramming/master/ICP-7/2.PNG)
 
-2.1
+![](https://raw.githubusercontent.com/DharaniMuli/BigDataProgramming/master/ICP-7/2.1.PNG)
 
-2.2
+![](https://raw.githubusercontent.com/DharaniMuli/BigDataProgramming/master/ICP-7/2.2.PNG)
 
 _**4. Open another Command prompt as a admin and run command "cqlsh" to open cqlsh command**_
 
-3
+![](https://raw.githubusercontent.com/DharaniMuli/BigDataProgramming/master/ICP-7/3.PNG)
 
 _**5. Now created keyspace, use keyspace and create table name "employee"**_
 
-createkeysapce
 
-use
+![](https://raw.githubusercontent.com/DharaniMuli/BigDataProgramming/master/ICP-7/createkeysapce.PNG)
 
-create
+
+
+![](https://raw.githubusercontent.com/DharaniMuli/BigDataProgramming/master/ICP-7/use.PNG)
+
+
+![](https://raw.githubusercontent.com/DharaniMuli/BigDataProgramming/master/ICP-7/create.PNG)
 
 _**6. Loaded the given data into created table**_
 
-copy
+![](https://raw.githubusercontent.com/DharaniMuli/BigDataProgramming/master/ICP-7/copy.PNG)
+
 
 _**7.  Performed different queries on the loaded data**_
 
 **Query1**: Displaying all the data
 
+![](https://raw.githubusercontent.com/DharaniMuli/BigDataProgramming/master/ICP-7/select.PNG)
+
+
 **Query2**:
+
+![](https://raw.githubusercontent.com/DharaniMuli/BigDataProgramming/master/ICP-7/Q2.PNG)
+
 
 **Query3**:
 
+![](https://raw.githubusercontent.com/DharaniMuli/BigDataProgramming/master/ICP-7/Q3.PNG)
+
 **Query4**:
+
+![](https://raw.githubusercontent.com/DharaniMuli/BigDataProgramming/master/ICP-7/Q4.PNG)
 
 **Query5**:
 
+![](https://raw.githubusercontent.com/DharaniMuli/BigDataProgramming/master/ICP-7/Q5.PNG)
+
 **Query6**:
 
-
+![](https://raw.githubusercontent.com/DharaniMuli/BigDataProgramming/master/ICP-7/Q6.PNG)
 
 
 ## My Learning Outcomes
