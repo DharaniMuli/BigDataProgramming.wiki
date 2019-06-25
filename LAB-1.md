@@ -249,7 +249,7 @@ Image
 
 ![](https://raw.githubusercontent.com/DharaniMuli/BigDataProgramming/master/LAB1/images/Part-4/4.JPG)
 
-2. QD
+2. Here we are filtering the records based on gender that are male and race: human
 
 ![](https://raw.githubusercontent.com/DharaniMuli/BigDataProgramming/master/LAB1/images/Part-4/5.JPG)
 
