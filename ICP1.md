@@ -51,3 +51,8 @@ Wiki Links:
 https://github.com/Tejadevarapalli/bigdataprogramming/wiki
 
 https://github.com/pavankotas/BigDataProgramming/wiki/ICP1
+
+
+References:
+
+http://bradhedlund.com/2011/09/10/understanding-hadoop-clusters-and-the-network/
