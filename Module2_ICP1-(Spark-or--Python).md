@@ -9,19 +9,47 @@
 ### Configurations/ steps followed:
 _**1. Should make sure spark and intelliJ is installed into system.
 
+![](https://raw.githubusercontent.com/DharaniMuli/BigDataProgramming/master/Module_2/ICP_1/Images/SparkInstalled.PNG)
 
-_**2. Should download winutils and past under bin folder, also set environmental variables for the same
+_**2.Also should make sure scala is marked while installing intelij, if you missed it they we can install it by navigating to File-> Settings->Plugins-> , now install scala. and then also set up SDK.
 
-_**3. Make sure we have entries like this in SBT file:
 
-scalaVersion := "2.11.8" //it should be spark version installed in your system
-libraryDependencies ++= Seq(
-  "org.apache.spark" %% "spark-core" % "2.1.0", 
-  "org.apache.spark" %% "spark-sql" % "2.1.0" 
-)
+![](https://raw.githubusercontent.com/DharaniMuli/BigDataProgramming/master/Module_2/ICP_1/Images/ScalaConfig.PNG)
+
+
+![](https://raw.githubusercontent.com/DharaniMuli/BigDataProgramming/master/Module_2/ICP_1/Images/ScalaSDK.PNG)
+
+
+![](https://raw.githubusercontent.com/DharaniMuli/BigDataProgramming/master/Module_2/ICP_1/Images/ScalaSDK1.PNG)
+
+
+
+_**3. Should download winutils and past under bin folder, also set environmental variables for the same
+
+![](https://raw.githubusercontent.com/DharaniMuli/BigDataProgramming/master/Module_2/ICP_1/Images/WinUtils1.PNG)
+
+
+![](https://raw.githubusercontent.com/DharaniMuli/BigDataProgramming/master/Module_2/ICP_1/Images/WinUtils2.PNG)
+
+
+_**4. Make sure we have entries like this in SBT file:
+
+![](https://raw.githubusercontent.com/DharaniMuli/BigDataProgramming/master/Module_2/ICP_1/Images/SBT.PNG)
+
 Then make sure IntelliJ knows about these libraries by either enabling "auto-import" or doing it manually by clicking the refresh-looking button on the SBT panel.
 
-_**4. Implemented WordCount and InverstedWordCount code base.
+_**5. Implemented WordCount and InverstedWordCount code base.
+
+![](https://raw.githubusercontent.com/DharaniMuli/BigDataProgramming/master/Module_2/ICP_1/Images/WordOutput1.PNG)
+
+![](https://raw.githubusercontent.com/DharaniMuli/BigDataProgramming/master/Module_2/ICP_1/Images/WordOutput2.PNG)
+
+![](https://raw.githubusercontent.com/DharaniMuli/BigDataProgramming/master/Module_2/ICP_1/Images/inverstedinput.PNG)
+
+![](https://raw.githubusercontent.com/DharaniMuli/BigDataProgramming/master/Module_2/ICP_1/Images/Inverstedoutput1.PNG)
+
+![](https://raw.githubusercontent.com/DharaniMuli/BigDataProgramming/master/Module_2/ICP_1/Images/Inverstedoutput2.PNG)
+
 
 ## Part-1
 _**1. Performed below transformations.
@@ -30,54 +58,110 @@ _1. Filter:  filter is kind of a where clause in a SQL statement._
 
 **Input:**
 
+
+![](https://raw.githubusercontent.com/DharaniMuli/BigDataProgramming/master/Module_2/ICP_1/Images/Input1.PNG)
+
+
 **Code:**
 
+![](https://raw.githubusercontent.com/DharaniMuli/BigDataProgramming/master/Module_2/ICP_1/Images/Filter.PNG)
+
 **Output:**
+
+![](https://raw.githubusercontent.com/DharaniMuli/BigDataProgramming/master/Module_2/ICP_1/Images/FilterOutput.PNG)
+
 
 _2. Sorting:  SortBy is same as sortBy clause in a SQL statement which sort the order wither ascending or descending order._
 
 **Input:**
 
+
+![](https://raw.githubusercontent.com/DharaniMuli/BigDataProgramming/master/Module_2/ICP_1/Images/Input1.PNG)
+
+
 **Code:**
 
+
+![](https://raw.githubusercontent.com/DharaniMuli/BigDataProgramming/master/Module_2/ICP_1/Images/Sort.PNG)
+
+
 **Output:**
+
+![](https://raw.githubusercontent.com/DharaniMuli/BigDataProgramming/master/Module_2/ICP_1/Images/SortOutput1.PNG)
+
+![](https://raw.githubusercontent.com/DharaniMuli/BigDataProgramming/master/Module_2/ICP_1/Images/SortOutput2.PNG)
+
 
 _3. Distinct:  distinct is same as distinct clause in a SQL statement which provides distinct output from the given input._
 
 **Input:**
 
+![](https://raw.githubusercontent.com/DharaniMuli/BigDataProgramming/master/Module_2/ICP_1/Images/Input1.PNG)
+
+
 **Code:**
 
+![](https://raw.githubusercontent.com/DharaniMuli/BigDataProgramming/master/Module_2/ICP_1/Images/distinctcode.PNG)
+
 **Output:**
+
+![](https://raw.githubusercontent.com/DharaniMuli/BigDataProgramming/master/Module_2/ICP_1/Images/distinctoutput.PNG)
 
 
 _**5. Performed below Scala Actions.
 
 _1. Count._
 
-**Input:**
-
 **Code:**
 
+
+![](https://raw.githubusercontent.com/DharaniMuli/BigDataProgramming/master/Module_2/ICP_1/Images/Actions.PNG)
+
+
 **Output:**
+
+
+![](https://raw.githubusercontent.com/DharaniMuli/BigDataProgramming/master/Module_2/ICP_1/Images/ActionOutput.PNG)
+
 
 
 _2. Take._
 
-**Input:**
 
 **Code:**
+
+
+![](https://raw.githubusercontent.com/DharaniMuli/BigDataProgramming/master/Module_2/ICP_1/Images/takecode.PNG)
+
+
+![](https://raw.githubusercontent.com/DharaniMuli/BigDataProgramming/master/Module_2/ICP_1/Images/takecode1.PNG)
+
+
+**Output:**
+
+![](https://raw.githubusercontent.com/DharaniMuli/BigDataProgramming/master/Module_2/ICP_1/Images/takeoutput.PNG)
+
+
+![](https://raw.githubusercontent.com/DharaniMuli/BigDataProgramming/master/Module_2/ICP_1/Images/takeoutput1.PNG)
+
+
+
+## Bonus: 
+Looking at the word count exampleabove, count the frequency of characters Implement the example using character count in the given input with MapReduce algorithm
+
+**Code:**
+
+![](https://raw.githubusercontent.com/DharaniMuli/BigDataProgramming/master/Module_2/ICP_1/Images/BonusCode.PNG)
+
 
 **Output:**
 
 
-## Bonus: Looking at the word count exampleabove, count the frequency of characters Implement the example using character count in the given input with MapReduce algorithm
+![](https://raw.githubusercontent.com/DharaniMuli/BigDataProgramming/master/Module_2/ICP_1/Images/BonusOutput1.PNG)
 
-**Input:**
+![](https://raw.githubusercontent.com/DharaniMuli/BigDataProgramming/master/Module_2/ICP_1/Images/BonusOutput2.PNG)
 
-**Code:**
-
-**Output:**
+![](https://raw.githubusercontent.com/DharaniMuli/BigDataProgramming/master/Module_2/ICP_1/Images/BonusOutput3.PNG)
 
 
 ## My Learning Outcomes
