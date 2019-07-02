@@ -21,113 +21,68 @@ libraryDependencies ++= Seq(
 )
 Then make sure IntelliJ knows about these libraries by either enabling "auto-import" or doing it manually by clicking the refresh-looking button on the SBT panel.
 
-_**2. Download then place the Cassandra in the C folder and install the same**_
+_**4. Implemented WordCount and InverstedWordCount code base.
 
-Download link : http://www.apache.org/dyn/closer.lua/cassandra/3.11.4/apache-cassandra-3.11.4-bin.tar.gz
+## Part-1
+_**1. Performed below transformations.
 
-![](https://raw.githubusercontent.com/DharaniMuli/BigDataProgramming/master/ICP-7/1.1.PNG)
+_1. Filter:  filter is kind of a where clause in a SQL statement._
 
-Set the path:
+**Input:**
 
-![](https://raw.githubusercontent.com/DharaniMuli/BigDataProgramming/master/ICP-7/1.2.PNG)
+**Code:**
 
+**Output:**
 
-![](https://raw.githubusercontent.com/DharaniMuli/BigDataProgramming/master/ICP-7/1.3.PNG)
+_2. Sorting:  SortBy is same as sortBy clause in a SQL statement which sort the order wither ascending or descending order._
 
-_**3. Open Command prompt as a admin and navigate to specific path of Cassandra and run the bath file to start the server**_
+**Input:**
 
-![](https://raw.githubusercontent.com/DharaniMuli/BigDataProgramming/master/ICP-7/2.PNG)
+**Code:**
 
-![](https://raw.githubusercontent.com/DharaniMuli/BigDataProgramming/master/ICP-7/2.1.PNG)
+**Output:**
 
-![](https://raw.githubusercontent.com/DharaniMuli/BigDataProgramming/master/ICP-7/2.2.PNG)
+_3. Distinct:  distinct is same as distinct clause in a SQL statement which provides distinct output from the given input._
 
-_**4. Open another Command prompt as a admin and run command "cqlsh" to open cqlsh command**_
+**Input:**
 
-![](https://raw.githubusercontent.com/DharaniMuli/BigDataProgramming/master/ICP-7/3.PNG)
+**Code:**
 
-_**5. Now created keyspace, use keyspace and create table name "employee"**_
-
-
-![](https://raw.githubusercontent.com/DharaniMuli/BigDataProgramming/master/ICP-7/createkeysapce.PNG)
-
+**Output:**
 
 
-![](https://raw.githubusercontent.com/DharaniMuli/BigDataProgramming/master/ICP-7/use.PNG)
+_**5. Performed below Scala Actions.
+
+_1. Count._
+
+**Input:**
+
+**Code:**
+
+**Output:**
 
 
-![](https://raw.githubusercontent.com/DharaniMuli/BigDataProgramming/master/ICP-7/create.PNG)
+_2. Take._
 
-_**6. Loaded the given data into created table**_
+**Input:**
 
-![](https://raw.githubusercontent.com/DharaniMuli/BigDataProgramming/master/ICP-7/copy.PNG)
+**Code:**
 
-
-_**7.  Performed different queries on the loaded data**_
-
-**Query1**: Displaying all the data
-
-![](https://raw.githubusercontent.com/DharaniMuli/BigDataProgramming/master/ICP-7/select.PNG)
+**Output:**
 
 
-**Query2**:
+## Bonus: Looking at the word count exampleabove, count the frequency of characters Implement the example using character count in the given input with MapReduce algorithm
 
-![](https://raw.githubusercontent.com/DharaniMuli/BigDataProgramming/master/ICP-7/Q2.PNG)
+**Input:**
 
+**Code:**
 
-**Query3**:
+**Output:**
 
-![](https://raw.githubusercontent.com/DharaniMuli/BigDataProgramming/master/ICP-7/Q3.PNG)
-
-**Query4**:
-
-![](https://raw.githubusercontent.com/DharaniMuli/BigDataProgramming/master/ICP-7/Q4.PNG)
-
-**Query5**:
-
-![](https://raw.githubusercontent.com/DharaniMuli/BigDataProgramming/master/ICP-7/Q5.PNG)
-
-**Query6**:
-
-![](https://raw.githubusercontent.com/DharaniMuli/BigDataProgramming/master/ICP-7/Q6.PNG)
-
-
-## Bonus:
-
-_1. Write a query that displays enames with first letter capitalized and all other letters in lowercase and length of enames whose enames start with J, A or N._
-
-To perform this I have written userdefined function in java programming language. Inorder to execute userdefined function we should make "enable_user_defined_functions: true" in he Cassandra configuration file.
-
-![](https://raw.githubusercontent.com/DharaniMuli/BigDataProgramming/master/ICP-7/config.PNG)
-
-![](https://raw.githubusercontent.com/DharaniMuli/BigDataProgramming/master/ICP-7/extracredit/userdefined.PNG)
-
-_2. Import any data from the given data set and apply the commands given_
-
-1. Performed Update data
-
-![](https://raw.githubusercontent.com/DharaniMuli/BigDataProgramming/master/ICP-7/updatedtabledata.PNG)
-
-
-2. Drop table column
-
-![](https://raw.githubusercontent.com/DharaniMuli/BigDataProgramming/master/ICP-7/extracredit/drop.PNG)
-
-3. Alter keyspace properties
-
-![](https://raw.githubusercontent.com/DharaniMuli/BigDataProgramming/master/ICP-7/extracredit/Keyspace1.PNG)
-
-![](https://raw.githubusercontent.com/DharaniMuli/BigDataProgramming/master/ICP-7/extracredit/alterkeyspace.PNG)
-
-
-5. Drop keyspace
-
-![](https://raw.githubusercontent.com/DharaniMuli/BigDataProgramming/master/ICP-7/extracredit/dropkeyspace.PNG)
 
 ## My Learning Outcomes
 
-I learned how to perform queries usind Cassandra query language (DDL, DML, CQL clauses) and also userdefined function.
-
+I understood hoe spark works. Also learned how write scala program to perform mapreduce functionality. Applied few transformation functions and actions on the given code.
 ## Team:
 
 * Dharani Muli
@@ -139,6 +94,10 @@ I learned how to perform queries usind Cassandra query language (DDL, DML, CQL c
 * https://github.com/Tejadevarapalli/bigdataprogramming/wiki/ICP7
 
 ## References:
-* http://www.apache.org/dyn/closer.lua/cassandra/3.11.4/apache-cassandra-3.11.4-bin.tar.gz
+* https://stdatalabs.com/2017/02/mapreduce-vs-spark-secondary-sor/
+* https://www.quora.com/What-is-secondary-sort-in-Hadoop-and-how-does-it-work
+* https://www.oreilly.com/library/view/data-algorithms/9781491906170/ch01.html
+* http://spark.apache.org/downloads.html
+* http://public-repo-1.hortonworks.com/hdp-win-alpha/winutils.exe
 
 
