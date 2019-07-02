@@ -175,7 +175,7 @@ I understood hoe spark works. Also learned how write scala program to perform ma
 
 ## Wiki Links:
 * https://github.com/pavankotas/BigDataProgramming/wiki/ICP7
-* https://github.com/Tejadevarapalli/bigdataprogramming/wiki/ICP7
+* https://github.com/Tejadevarapalli/bigdataprogramming/wiki/Module2-ICP1
 
 ## References:
 * https://stdatalabs.com/2017/02/mapreduce-vs-spark-secondary-sor/
