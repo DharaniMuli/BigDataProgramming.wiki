@@ -157,7 +157,8 @@ _2. Take._
 **Output:**
 ![](https://raw.githubusercontent.com/DharaniMuli/BigDataProgramming/master/Module_2/ICP_1/Images/part2ouput.jpg)
 
-**Please find the video for part-2 explanation:**
+**Please find the video for part-2 explanation:** 
+[Click Here for video](https://github.com/DharaniMuli/BigDataProgramming/tree/master/LAB1)
 
 
 **_Bonus: _**
