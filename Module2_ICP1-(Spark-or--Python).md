@@ -166,7 +166,7 @@ _2. Take._
 ![](https://raw.githubusercontent.com/DharaniMuli/BigDataProgramming/master/Module_2/ICP_1/Images/SS2.PNG)
 
 **Please find the video for part-2 explanation:** 
-[Click Here for video](https://github.com/DharaniMuli/BigDataProgramming/tree/master/LAB1)
+[Click Here for video](https://youtu.be/CDJrgku3clA)
 
 
 **_Bonus: _**
