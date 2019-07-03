@@ -157,6 +157,8 @@ _2. Take._
 **Output:**
 ![](https://raw.githubusercontent.com/DharaniMuli/BigDataProgramming/master/Module_2/ICP_1/Images/part2ouput.jpg)
 
+**Please find the video for part-2 explanation:**
+
 
 **_Bonus: _**
 Looking at the word count exampleabove, count the frequency of characters Implement the example using character count in the given input with MapReduce algorithm
