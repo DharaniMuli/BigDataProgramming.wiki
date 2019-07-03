@@ -149,13 +149,21 @@ _2. Take._
 
 **Input:**
 
-![](https://raw.githubusercontent.com/DharaniMuli/BigDataProgramming/master/Module_2/ICP_1/Images/part1input.jpg)
+
+![](https://raw.githubusercontent.com/DharaniMuli/BigDataProgramming/master/Module_2/ICP_1/Images/SSInput.PNG)
+
 
 **Code:**
-![](https://raw.githubusercontent.com/DharaniMuli/BigDataProgramming/master/Module_2/ICP_1/Images/part2code.jpg)
+
+
+![](https://raw.githubusercontent.com/DharaniMuli/BigDataProgramming/master/Module_2/ICP_1/Images/SSCode.PNG)
 
 **Output:**
-![](https://raw.githubusercontent.com/DharaniMuli/BigDataProgramming/master/Module_2/ICP_1/Images/part2ouput.jpg)
+
+
+![](https://raw.githubusercontent.com/DharaniMuli/BigDataProgramming/master/Module_2/ICP_1/Images/SS1.PNG)
+
+![](https://raw.githubusercontent.com/DharaniMuli/BigDataProgramming/master/Module_2/ICP_1/Images/SS2.PNG)
 
 **Please find the video for part-2 explanation:** 
 [Click Here for video](https://github.com/DharaniMuli/BigDataProgramming/tree/master/LAB1)
@@ -182,6 +190,7 @@ Looking at the word count exampleabove, count the frequency of characters Implem
 ## My Learning Outcomes
 
 I understood hoe spark works. Also learned how write scala program to perform mapreduce functionality. Applied few transformation functions and actions on the given code.
+
 ## Team:
 
 * Dharani Muli
