@@ -96,8 +96,8 @@ From this lab I have learnt how to program advanced concepts in the spark using 
 * https://github.com/Tejadevarapalli/bigdataprogramming/wiki/Module2_ICP2
 
 ## References:
-• https://umkc.box.com/s/qv7iw89pzdafhg1308ztymx4qqe70awf
-• https://umkc.box.com/s/ujksg7hnkoz6yg5oxdqy0z5dp83fjbwp
-• https://umkc.box.com/s/979ogyjq620nsltt6uq4o814rbhrjvd4
-• https://www.geeksforgeeks.org/merge-sort/
-• https://spark.apache.org/docs/latest/rdd-programming-guide.html
+* https://umkc.box.com/s/qv7iw89pzdafhg1308ztymx4qqe70awf
+* https://umkc.box.com/s/ujksg7hnkoz6yg5oxdqy0z5dp83fjbwp
+* https://umkc.box.com/s/979ogyjq620nsltt6uq4o814rbhrjvd4
+* https://www.geeksforgeeks.org/merge-sort/
+* https://spark.apache.org/docs/latest/rdd-programming-guide.html
