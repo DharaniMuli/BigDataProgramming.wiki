@@ -92,8 +92,8 @@ From this lab I have learnt how to program advanced concepts in the spark using 
 * Teja Devarapalli
 
 ## Wiki Links:
-* https://github.com/pavankotas/BigDataProgramming/wiki/ICP7
-* https://github.com/Tejadevarapalli/bigdataprogramming/wiki/Module2-ICP1
+* https://github.com/pavankotas/BigDataProgramming/wiki/Module2_ICP2-(Spark)
+* https://github.com/Tejadevarapalli/bigdataprogramming/wiki/Module2_ICP2
 
 ## References:
 • https://umkc.box.com/s/qv7iw89pzdafhg1308ztymx4qqe70awf
