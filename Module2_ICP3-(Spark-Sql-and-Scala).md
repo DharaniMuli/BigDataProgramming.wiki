@@ -12,6 +12,8 @@
 
 ![](https://raw.githubusercontent.com/DharaniMuli/BigDataProgramming/master/Module_2/ICP_3/Images/Load.PNG)
 
+![](https://raw.githubusercontent.com/DharaniMuli/BigDataProgramming/master/Module_2/ICP_3/Images/output.PNG)
+
 **_`1. Input`_**
 
 ![](https://raw.githubusercontent.com/DharaniMuli/BigDataProgramming/master/Module_2/ICP_3/Images/dup1.PNG)
@@ -45,7 +47,7 @@
 
 **_`1. Input`_**
 
-![](https://raw.githubusercontent.com/DharaniMuli/BigDataProgramming/master/Module_2/ICP_1/Images/join1.PNG)
+![](https://raw.githubusercontent.com/DharaniMuli/BigDataProgramming/master/Module_2/ICP_3/Images/join1.PNG)
 
 **_`Output`_**
 ![](https://raw.githubusercontent.com/DharaniMuli/BigDataProgramming/master/Module_2/ICP_3/Images/joinrel1.PNG)
