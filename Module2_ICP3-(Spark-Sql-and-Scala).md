@@ -85,8 +85,8 @@ Understood and got handson experience on Data frames,Construction of Data Frames
 * Teja Devarapalli
 
 ## Wiki Links:
-* https://github.com/pavankotas/BigDataProgramming/wiki/Module2_ICP2-(Spark)
-* https://github.com/Tejadevarapalli/bigdataprogramming/wiki/Module2_ICP2
+https://github.com/Tejadevarapalli/bigdataprogramming/wiki/Module2_ICP3
+https://github.com/Tejadevarapalli/bigdataprogramming/wiki/Module2_ICP3
 
 ## References:
 * https://spark.apache.org/docs/latest/sql-programming-guide.html
