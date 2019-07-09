@@ -9,45 +9,34 @@
 1. Apply Union operation on the dataset and order the output by CountryName alphabetically. 
 1. Use Groupby Query based ontreatment.
 
+
+![](https://raw.githubusercontent.com/DharaniMuli/BigDataProgramming/master/Module_2/ICP_3/Images/Load.PNG)
+
 **_`1. Input`_**
 
-![](https://raw.githubusercontent.com/DharaniMuli/BigDataProgramming/master/Module_2/ICP_1/Images/SparkInstalled.PNG)
+![](https://raw.githubusercontent.com/DharaniMuli/BigDataProgramming/master/Module_2/ICP_3/Images/dup1.PNG)
 
 **_`Output`_**
+
+![](https://raw.githubusercontent.com/DharaniMuli/BigDataProgramming/master/Module_2/ICP_3/Images/dup2.PNG)
 
 **_`2. Input`_**
 
+![](https://raw.githubusercontent.com/DharaniMuli/BigDataProgramming/master/Module_2/ICP_3/Images/union.PNG)
+
 **_`Output`_**
 
+![](https://raw.githubusercontent.com/DharaniMuli/BigDataProgramming/master/Module_2/ICP_3/Images/union1.PNG)
 
 **_`3. Input`_**
 
-**_`Output`_**
-
-
-**_`4. Input`_**
+![](https://raw.githubusercontent.com/DharaniMuli/BigDataProgramming/master/Module_2/ICP_3/Images/group.PNG)
 
 **_`Output`_**
 
-
-**_`5. Input`_**
-
-**_`Output`_**
+![](https://raw.githubusercontent.com/DharaniMuli/BigDataProgramming/master/Module_2/ICP_3/Images/group1.PNG)
 
 
-**_`6. Input`_**
-
-**_`Output`_**
-
-
-**_`7. Input`_**
-
-**_`Output`_**
-
-
-**_`8. Input`_**
-
-**_`Output`_**
 
 ### Part-2
 1. Apply the basic queries related to Joins and aggregate functions (at least 2)
@@ -56,43 +45,31 @@
 
 **_`1. Input`_**
 
-![](https://raw.githubusercontent.com/DharaniMuli/BigDataProgramming/master/Module_2/ICP_1/Images/SparkInstalled.PNG)
+![](https://raw.githubusercontent.com/DharaniMuli/BigDataProgramming/master/Module_2/ICP_1/Images/join1.PNG)
 
 **_`Output`_**
+![](https://raw.githubusercontent.com/DharaniMuli/BigDataProgramming/master/Module_2/ICP_3/Images/joinrel1.PNG)
 
 **_`2. Input`_**
 
+![](https://raw.githubusercontent.com/DharaniMuli/BigDataProgramming/master/Module_2/ICP_3/Images/join2.PNG)
+
 **_`Output`_**
+
+![](https://raw.githubusercontent.com/DharaniMuli/BigDataProgramming/master/Module_2/ICP_3/Images/joinrel2.PNG)
 
 
 **_`3. Input`_**
 
-**_`Output`_**
-
-
-**_`4. Input`_**
+![](https://raw.githubusercontent.com/DharaniMuli/BigDataProgramming/master/Module_2/ICP_3/Images/row.PNG)
 
 **_`Output`_**
 
+![](https://raw.githubusercontent.com/DharaniMuli/BigDataProgramming/master/Module_2/ICP_3/Images/row1.PNG)
 
-**_`5. Input`_**
+### Bonus
 
-**_`Output`_**
-
-
-**_`6. Input`_**
-
-**_`Output`_**
-
-
-**_`7. Input`_**
-
-**_`Output`_**
-
-
-**_`8. Input`_**
-
-**_`Output`_**
+![](https://raw.githubusercontent.com/DharaniMuli/BigDataProgramming/master/Module_2/ICP_3/Images/bonus.PNG)
 
 
 ## My Learning Outcomes
