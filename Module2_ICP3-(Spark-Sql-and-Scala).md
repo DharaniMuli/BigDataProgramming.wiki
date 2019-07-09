@@ -85,7 +85,7 @@ Understood and got handson experience on Data frames,Construction of Data Frames
 * Teja Devarapalli
 
 ## Wiki Links:
-https://github.com/Tejadevarapalli/bigdataprogramming/wiki/Module2_ICP3
+https://github.com/pavankotas/BigDataProgramming/wiki/Module2_ICP3
 https://github.com/Tejadevarapalli/bigdataprogramming/wiki/Module2_ICP3
 
 ## References:
