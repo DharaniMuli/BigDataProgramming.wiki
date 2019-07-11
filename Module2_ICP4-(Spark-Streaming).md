@@ -1,1 +1,1 @@
-Content
+Learned basic concepts of spark streaming and  performed spark streaming. Perform windows operation in the pyspark
