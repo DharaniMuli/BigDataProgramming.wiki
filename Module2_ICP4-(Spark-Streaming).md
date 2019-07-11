@@ -1,43 +1,38 @@
-Learned basic concepts of spark streaming and  performed spark streaming. Perform windows operation in the pyspark
-
-# In Class Programming 3 for Module_2
+# In Class Programming 4 for Module_2
 
 ## Problem Statements:
 
 ### Part-1
 1. Spark Streaming using log file generator. Use the instructions in the slides
 
-
-
 ### Configuration
-![](https://raw.githubusercontent.com/DharaniMuli/BigDataProgramming/master/Module_2/ICP_3/Images/Load.PNG)
 
-![](https://raw.githubusercontent.com/DharaniMuli/BigDataProgramming/master/Module_2/ICP_3/Images/output.PNG)
+![](https://raw.githubusercontent.com/DharaniMuli/BigDataProgramming/master/Module_2/ICP_4/Images/cmd.PNG)
+
+![](https://raw.githubusercontent.com/DharaniMuli/BigDataProgramming/master/Module_2/ICP_4/Images/env.PNG)
 
 **_`1. Input`_**
 
-![](https://raw.githubusercontent.com/DharaniMuli/BigDataProgramming/master/Module_2/ICP_3/Images/dup1.PNG)
+![](https://raw.githubusercontent.com/DharaniMuli/BigDataProgramming/master/Module_2/ICP_4/Images/Part-1/1.PNG)
+
+![](https://raw.githubusercontent.com/DharaniMuli/BigDataProgramming/master/Module_2/ICP_4/Images/Part-1/2.PNG)
+
+![](https://raw.githubusercontent.com/DharaniMuli/BigDataProgramming/master/Module_2/ICP_4/Images/Part-1/3.PNG)
+
+![](https://raw.githubusercontent.com/DharaniMuli/BigDataProgramming/master/Module_2/ICP_4/Images/Part-1/8.PNG)
 
 **_`Output`_**
 
-![](https://raw.githubusercontent.com/DharaniMuli/BigDataProgramming/master/Module_2/ICP_3/Images/dup2.PNG)
+![](https://raw.githubusercontent.com/DharaniMuli/BigDataProgramming/master/Module_2/ICP_4/Images/Part-1/4.PNG)
 
-**_`2. Input`_**
 
-![](https://raw.githubusercontent.com/DharaniMuli/BigDataProgramming/master/Module_2/ICP_3/Images/union.PNG)
+![](https://raw.githubusercontent.com/DharaniMuli/BigDataProgramming/master/Module_2/ICP_4/Images/Part-1/5.PNG)
 
-**_`Output`_**
+![](https://raw.githubusercontent.com/DharaniMuli/BigDataProgramming/master/Module_2/ICP_4/Images/Part-1/6.PNG)
 
-![](https://raw.githubusercontent.com/DharaniMuli/BigDataProgramming/master/Module_2/ICP_3/Images/union1.PNG)
+![](https://raw.githubusercontent.com/DharaniMuli/BigDataProgramming/master/Module_2/ICP_4/Images/Part-1/7.PNG)
 
-**_`3. Input`_**
-
-![](https://raw.githubusercontent.com/DharaniMuli/BigDataProgramming/master/Module_2/ICP_3/Images/group.PNG)
-
-**_`Output`_**
-
-![](https://raw.githubusercontent.com/DharaniMuli/BigDataProgramming/master/Module_2/ICP_3/Images/group1.PNG)
-
+![](https://raw.githubusercontent.com/DharaniMuli/BigDataProgramming/master/Module_2/ICP_4/Images/Part-1/9.PNG)
 
 
 ### Part-2
@@ -46,32 +41,23 @@ Learned basic concepts of spark streaming and  performed spark streaming. Perfor
 
 **_`1. Input`_**
 
-![](https://raw.githubusercontent.com/DharaniMuli/BigDataProgramming/master/Module_2/ICP_3/Images/join1.PNG)
+![](https://raw.githubusercontent.com/DharaniMuli/BigDataProgramming/master/Module_2/ICP_4/Images/Part-2/1.PNG)
+
+![](https://raw.githubusercontent.com/DharaniMuli/BigDataProgramming/master/Module_2/ICP_4/Images/Part-2/2.PNG)
+
+![](https://raw.githubusercontent.com/DharaniMuli/BigDataProgramming/master/Module_2/ICP_4/Images/Part-2/4.PNG)
 
 **_`Output`_**
-![](https://raw.githubusercontent.com/DharaniMuli/BigDataProgramming/master/Module_2/ICP_3/Images/joinresl1.PNG)
+![](https://raw.githubusercontent.com/DharaniMuli/BigDataProgramming/master/Module_2/ICP_4/Images/Part-2/3.PNG)
 
-**_`2. Input`_**
-
-![](https://raw.githubusercontent.com/DharaniMuli/BigDataProgramming/master/Module_2/ICP_3/Images/join2.PNG)
-
-**_`Output`_**
-
-![](https://raw.githubusercontent.com/DharaniMuli/BigDataProgramming/master/Module_2/ICP_3/Images/joinresl2.PNG)
-
-
-**_`3. Input`_**
-
-![](https://raw.githubusercontent.com/DharaniMuli/BigDataProgramming/master/Module_2/ICP_3/Images/row.PNG)
-
-**_`Output`_**
-
-![](https://raw.githubusercontent.com/DharaniMuli/BigDataProgramming/master/Module_2/ICP_3/Images/row1.PNG)
+![](https://raw.githubusercontent.com/DharaniMuli/BigDataProgramming/master/Module_2/ICP_4/Images/Part-2/5.PNG)
 
 ### Bonus: 
 Spark Streaming for Character Frequency using TCP Socket. Perform windows operation by specifying length/interval and Join operations.
 
-![](https://raw.githubusercontent.com/DharaniMuli/BigDataProgramming/master/Module_2/ICP_3/Images/bonus.PNG)
+![](https://raw.githubusercontent.com/DharaniMuli/BigDataProgramming/master/Module_2/ICP_4/Images/Bonus/1.PNG)
+
+![](https://raw.githubusercontent.com/DharaniMuli/BigDataProgramming/master/Module_2/ICP_4/Images/Bonus/2.PNG)
 
 
 ## My Learning Outcomes
@@ -89,7 +75,7 @@ https://github.com/pavankotas/BigDataProgramming/wiki/Module2_ICP3
 https://github.com/Tejadevarapalli/bigdataprogramming/wiki/Module2_ICP3
 
 ## References:
-* https://spark.apache.org/docs/latest/sql-programming-guide.html
-* https://spark.apache.org/docs/2.2.0/sql-programming-guide.html
-* https://www.tutorialspoint.com/spark_sql/spark_sql_dataframes.htm
-* https://spark.apache.org/docs/1.6.3/api/java/org/apache/spark/sql/DataFrame.html
+* https://umkc.box.com/s/gg5xy77kaepawu3ewelzqojyjjg7fe2e
+* https://spark.apache.org/docs/2.2.0/streaming-programming-guide.html
+* https://www.edureka.co/blog/spark-streaming/
+* https://github.com/rsanchez-wsu/jfiles/wiki/Windows-10-Telnet-&-NetCat
