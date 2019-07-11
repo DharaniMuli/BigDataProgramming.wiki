@@ -71,8 +71,8 @@ Learned basic concepts of spark streaming and  performed spark streaming. Perfor
 * Teja Devarapalli
 
 ## Wiki Links:
-https://github.com/pavankotas/BigDataProgramming/wiki/Module2_ICP3
-https://github.com/Tejadevarapalli/bigdataprogramming/wiki/Module2_ICP3
+https://github.com/pavankotas/BigDataProgramming/wiki/Module2_ICP4
+https://github.com/Tejadevarapalli/bigdataprogramming/wiki/Module2_ICP4
 
 ## References:
 * https://umkc.box.com/s/gg5xy77kaepawu3ewelzqojyjjg7fe2e
