@@ -31,9 +31,13 @@ image 3
 image 4
 
 
-**_`3. Installed pyspark and graphframes in python`_**
+**_`3. I updated my build.sbt file with scala version and graphframes`_**
 
-image 5
+image 6
+_We can get the scala version when we run : spark-shell command_
+
+
+image 7
 
 ![](https://raw.githubusercontent.com/DharaniMuli/BigDataProgramming/master/Module_2/ICP_1/Images/WinUtils1.PNG)
 
