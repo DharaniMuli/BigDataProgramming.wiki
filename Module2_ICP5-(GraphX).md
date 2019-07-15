@@ -1,4 +1,4 @@
-# In Class Programming 1 for Module_2
+# In Class Programming 5 for Module_2
 
 ## Problem Statements:
 
@@ -14,7 +14,7 @@
 Now copy and paste it in your spark jar folder.
 
 
-**_`2.Run below command`_**
+**_`2.Run below command for Scala`_**
 
 Spark-shell -–packages graphframes:graphframes:0.6.0-spark2.3-s_2.11
 
@@ -22,18 +22,18 @@ image1
 
 image2
 
-
-![](https://raw.githubusercontent.com/DharaniMuli/BigDataProgramming/master/Module_2/ICP_1/Images/ScalaConfig.PNG)
-
-
-![](https://raw.githubusercontent.com/DharaniMuli/BigDataProgramming/master/Module_2/ICP_1/Images/ScalaSDK.PNG)
+**_`2.Run below command for Pyspark`_**
 
 
-![](https://raw.githubusercontent.com/DharaniMuli/BigDataProgramming/master/Module_2/ICP_1/Images/ScalaSDK1.PNG)
+Pyspark --packages  graphframes:graphframes:0.7.0-spark2.4-s_2.11
+
+image 3
+image 4
 
 
+**_`3. Installed pyspark and graphframes in python`_**
 
-**_`3. Should download winutils and past under bin folder, also set environmental variables for the same`_**
+image 5
 
 ![](https://raw.githubusercontent.com/DharaniMuli/BigDataProgramming/master/Module_2/ICP_1/Images/WinUtils1.PNG)
 
