@@ -7,11 +7,20 @@
 3. Bonus: Looking at the word count exampleabove, count the frequency of characters Implement the example using character count in the given input with MapReduce algorithm
 
 ### Configurations/ steps followed:
-**_`1. Should make sure spark and intelliJ is installed into system.`_**
+**_`1. Download first 3 packages in jar from below link.`_**
 
-![](https://raw.githubusercontent.com/DharaniMuli/BigDataProgramming/master/Module_2/ICP_1/Images/SparkInstalled.PNG)
+![](https://spark-packages.org/package/graphframes/graphframes)
 
-**_`2.Also should make sure scala is marked while installing intelij, if you missed it they we can install it by navigating to File-> Settings->Plugins-> , now install scala. and then also set up SDK.`_**
+Now copy and paste it in your spark jar folder.
+
+
+**_`2.Run below command`_**
+
+Spark-shell -–packages graphframes:graphframes:0.6.0-spark2.3-s_2.11
+
+image1
+
+image2
 
 
 ![](https://raw.githubusercontent.com/DharaniMuli/BigDataProgramming/master/Module_2/ICP_1/Images/ScalaConfig.PNG)
