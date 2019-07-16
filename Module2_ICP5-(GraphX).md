@@ -89,17 +89,16 @@ _**## Outputs:**_
 
 ## My Learning Outcomes
 
-In todays's ICP I learned a new concept "graphframes" in spark. Basic commands on creation of data frames.
+In todays's ICP I learned a new concept "graph frames" in spark. Basic commands on creation of data frames.
 
 ## Team:
-
 * Dharani Muli
 * Chakra Pavan Kumar Kota
 * Teja Devarapalli
 
 ## Wiki Links:
-* https://github.com/pavankotas/BigDataProgramming/wiki/ICP7
-* https://github.com/Tejadevarapalli/bigdataprogramming/wiki/Module2-ICP1
+* https://github.com/pavankotas/BigDataProgramming/wiki/Module2_Icp5
+* https://github.com/Tejadevarapalli/bigdataprogramming/wiki/Module2_ICP5
 
 ## References:
 * https://umkc.app.box.com/s/1drojp9ndqhlpee0gdvuvwuygk8phdyb
