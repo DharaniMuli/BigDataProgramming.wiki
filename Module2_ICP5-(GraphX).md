@@ -83,9 +83,19 @@ _**## Outputs:**_
 
 ![](https://raw.githubusercontent.com/DharaniMuli/BigDataProgramming/master/Module_2/ICP_5/Images/r3.PNG)
 
+![](https://raw.githubusercontent.com/DharaniMuli/BigDataProgramming/master/Module_2/ICP_5/Images/r4.PNG)
+
+![](https://raw.githubusercontent.com/DharaniMuli/BigDataProgramming/master/Module_2/ICP_5/Images/indegree.PNG)
+
+![](https://raw.githubusercontent.com/DharaniMuli/BigDataProgramming/master/Module_2/ICP_5/Images/outdegree.PNG)
+
+
 ## _**Bonus**_
 
 ![](https://github.com/DharaniMuli/BigDataProgramming/blob/master/Module_2/ICP_5/Images/query/4.PNG)
+
+![](https://raw.githubusercontent.com/DharaniMuli/BigDataProgramming/master/Module_2/ICP_5/Images/bonus1.PNG)
+
 
 ## My Learning Outcomes
 
