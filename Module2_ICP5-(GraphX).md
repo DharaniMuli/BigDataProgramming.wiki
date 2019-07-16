@@ -69,7 +69,7 @@ _5.Vertex in-Degree and out-Degree._
 ![](https://github.com/DharaniMuli/BigDataProgramming/blob/master/Module_2/ICP_5/Images/query/3.PNG)
 
 
-_7.Apply the motif findings._
+_6.Apply the motif findings._
 
 ![](https://github.com/DharaniMuli/BigDataProgramming/blob/master/Module_2/ICP_5/Images/query/7.PNG)
 
