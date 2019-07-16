@@ -154,7 +154,7 @@ _11.Apply the motif findings._
 
 ## My Learning Outcomes
 
-I understood hoe spark works. Also learned how write scala program to perform mapreduce functionality. Applied few transformation functions and actions on the given code.
+In todays's ICP I learned a new concept "graphframes" in spark. Basic commands on creation of data frames.
 
 ## Team:
 
@@ -167,8 +167,11 @@ I understood hoe spark works. Also learned how write scala program to perform ma
 * https://github.com/Tejadevarapalli/bigdataprogramming/wiki/Module2-ICP1
 
 ## References:
-* https://stdatalabs.com/2017/02/mapreduce-vs-spark-secondary-sor/
-* https://www.quora.com/What-is-secondary-sort-in-Hadoop-and-how-does-it-work
-* https://www.oreilly.com/library/view/data-algorithms/9781491906170/ch01.html
-* http://spark.apache.org/downloads.html
-* http://public-repo-1.hortonworks.com/hdp-win-alpha/winutils.exe
+* https://umkc.app.box.com/s/1drojp9ndqhlpee0gdvuvwuygk8phdyb
+* https://spark.apache.org/docs/latest/graphx-programming-guide.html
+*http://www.sparktutorials.net/Analyzing+Flight+Data%3A+A+Gentle+Introduction+to+GraphX+in+Sparkhttp://www.sparktutorials.net/Analyzing+Flight+Data%3A+A+Gentle+Introduction+to+GraphX+in+Spark
+* https://mapr.com/blog/how-get-started-using-apache-spark-graphx-scala/
+* https://www.edureka.co/blog/spark-graphx/
+* https://graphframes.github.io/user-guide.html
+* https://databricks.com/blog/2016/03/03/introducing-graphframes.html
+* https://spark-packages.org/package/graphframes/graphframes
