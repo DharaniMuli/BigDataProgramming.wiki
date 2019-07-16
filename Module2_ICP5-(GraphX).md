@@ -13,7 +13,6 @@
 
 Now copy and paste it in your spark jar folder.
 
-
 **_`2.Run below command for Scala`_**
 
 Spark-shell -–packages graphframes:graphframes:0.6.0-spark2.3-s_2.11
@@ -37,42 +36,10 @@ image 6
 _We can get the scala version when we run : spark-shell command_
 
 
-image 7
-
-![](https://raw.githubusercontent.com/DharaniMuli/BigDataProgramming/master/Module_2/ICP_1/Images/WinUtils1.PNG)
-
-
-![](https://raw.githubusercontent.com/DharaniMuli/BigDataProgramming/master/Module_2/ICP_1/Images/WinUtils2.PNG)
-
-
-**_`4. Make sure we have entries like this in SBT file:`_**
-
-![](https://raw.githubusercontent.com/DharaniMuli/BigDataProgramming/master/Module_2/ICP_1/Images/SBT.PNG)
-
-Then make sure IntelliJ knows about these libraries by either enabling "auto-import" or doing it manually by clicking the refresh-looking button on the SBT panel.
-
-**_`5. Implemented WordCount and InverstedWordCount code base.`_**
-
-![](https://raw.githubusercontent.com/DharaniMuli/BigDataProgramming/master/Module_2/ICP_1/Images/WordOutput1.PNG)
-
-![](https://raw.githubusercontent.com/DharaniMuli/BigDataProgramming/master/Module_2/ICP_1/Images/WordOutput2.PNG)
-
-![](https://raw.githubusercontent.com/DharaniMuli/BigDataProgramming/master/Module_2/ICP_1/Images/inverstedinput.PNG)
-
-![](https://raw.githubusercontent.com/DharaniMuli/BigDataProgramming/master/Module_2/ICP_1/Images/Inverstedoutput1.PNG)
-
-![](https://raw.githubusercontent.com/DharaniMuli/BigDataProgramming/master/Module_2/ICP_1/Images/Inverstedoutput2.PNG)
-
+**_`4. Loaded given data, created dataframes and executed few commands:`_**
 
 ## Part-1
-_**1. Performed below transformations.**_
-
-_1. Filter:  filter is kind of a where clause in a SQL statement._
-
-**Input:**
-
-
-![](https://raw.githubusercontent.com/DharaniMuli/BigDataProgramming/master/Module_2/ICP_1/Images/Input1.PNG)
+_**1. Import the dataset as a csv file and create data framesdirectly on importthan create graph out of the data frame created.**_
 
 
 **Code:**
@@ -84,12 +51,7 @@ _1. Filter:  filter is kind of a where clause in a SQL statement._
 ![](https://raw.githubusercontent.com/DharaniMuli/BigDataProgramming/master/Module_2/ICP_1/Images/FilterOutput.PNG)
 
 
-_2. Sorting:  SortBy is same as sortBy clause in a SQL statement which sort the order wither ascending or descending order._
-
-**Input:**
-
-
-![](https://raw.githubusercontent.com/DharaniMuli/BigDataProgramming/master/Module_2/ICP_1/Images/Input1.PNG)
+_2. Concatenate chunks into list & convert to DataFrame._
 
 
 **Code:**
@@ -105,12 +67,7 @@ _2. Sorting:  SortBy is same as sortBy clause in a SQL statement which sort the 
 ![](https://raw.githubusercontent.com/DharaniMuli/BigDataProgramming/master/Module_2/ICP_1/Images/SortOutput2.PNG)
 
 
-_3. Distinct:  distinct is same as distinct clause in a SQL statement which provides distinct output from the given input._
-
-**Input:**
-
-![](https://raw.githubusercontent.com/DharaniMuli/BigDataProgramming/master/Module_2/ICP_1/Images/Input1.PNG)
-
+_4.Name Columns._
 
 **Code:**
 
@@ -121,9 +78,7 @@ _3. Distinct:  distinct is same as distinct clause in a SQL statement which prov
 ![](https://raw.githubusercontent.com/DharaniMuli/BigDataProgramming/master/Module_2/ICP_1/Images/distinctoutput.PNG)
 
 
-_**2. Performed below Scala Actions.**_
-
-_1. Count._
+_**5.Output DataFrame.**_
 
 **Code:**
 
@@ -136,68 +91,72 @@ _1. Count._
 
 ![](https://raw.githubusercontent.com/DharaniMuli/BigDataProgramming/master/Module_2/ICP_1/Images/ActionOutput.PNG)
 
-
-
-_2. Take._
-
-
-**Code:**
-
-
-![](https://raw.githubusercontent.com/DharaniMuli/BigDataProgramming/master/Module_2/ICP_1/Images/takecode.PNG)
-
-
-![](https://raw.githubusercontent.com/DharaniMuli/BigDataProgramming/master/Module_2/ICP_1/Images/takecode1.PNG)
-
-
-**Output:**
-
-![](https://raw.githubusercontent.com/DharaniMuli/BigDataProgramming/master/Module_2/ICP_1/Images/takeoutput.PNG)
-
-
-![](https://raw.githubusercontent.com/DharaniMuli/BigDataProgramming/master/Module_2/ICP_1/Images/takeoutput1.PNG)
-
-
-## Part-2
-
-**Input:**
-
-
-![](https://raw.githubusercontent.com/DharaniMuli/BigDataProgramming/master/Module_2/ICP_1/Images/SSInput.PNG)
+_6. Create vertices._
 
 
 **Code:**
 
 
-![](https://raw.githubusercontent.com/DharaniMuli/BigDataProgramming/master/Module_2/ICP_1/Images/SSCode.PNG)
+![](https://raw.githubusercontent.com/DharaniMuli/BigDataProgramming/master/Module_2/ICP_1/Images/Sort.PNG)
+
 
 **Output:**
 
+_7.Show some vertices._
 
-![](https://raw.githubusercontent.com/DharaniMuli/BigDataProgramming/master/Module_2/ICP_1/Images/SS1.PNG)
-
-![](https://raw.githubusercontent.com/DharaniMuli/BigDataProgramming/master/Module_2/ICP_1/Images/SS2.PNG)
-
-**Please find the video for part-2 explanation:** 
-[Click Here for video](https://youtu.be/CDJrgku3clA)
-
-
-**_Bonus: _**
-Looking at the word count exampleabove, count the frequency of characters Implement the example using character count in the given input with MapReduce algorithm
 
 **Code:**
 
-![](https://raw.githubusercontent.com/DharaniMuli/BigDataProgramming/master/Module_2/ICP_1/Images/BonusCode.PNG)
+
+![](https://raw.githubusercontent.com/DharaniMuli/BigDataProgramming/master/Module_2/ICP_1/Images/Sort.PNG)
 
 
 **Output:**
 
+_8.Show some edges._
 
-![](https://raw.githubusercontent.com/DharaniMuli/BigDataProgramming/master/Module_2/ICP_1/Images/BonusOutput1.PNG)
 
-![](https://raw.githubusercontent.com/DharaniMuli/BigDataProgramming/master/Module_2/ICP_1/Images/BonusOutput2.PNG)
+**Code:**
 
-![](https://raw.githubusercontent.com/DharaniMuli/BigDataProgramming/master/Module_2/ICP_1/Images/BonusOutput3.PNG)
+
+![](https://raw.githubusercontent.com/DharaniMuli/BigDataProgramming/master/Module_2/ICP_1/Images/Sort.PNG)
+
+
+**Output:**
+
+_9.Vertex in-Degree._
+
+
+**Code:**
+
+
+![](https://raw.githubusercontent.com/DharaniMuli/BigDataProgramming/master/Module_2/ICP_1/Images/Sort.PNG)
+
+
+**Output:**
+
+_10.Vertex out-Degree._
+
+
+**Code:**
+
+
+![](https://raw.githubusercontent.com/DharaniMuli/BigDataProgramming/master/Module_2/ICP_1/Images/Sort.PNG)
+
+
+**Output:**
+
+_11.Apply the motif findings._
+
+
+**Code:**
+
+
+![](https://raw.githubusercontent.com/DharaniMuli/BigDataProgramming/master/Module_2/ICP_1/Images/Sort.PNG)
+
+
+**Output:**
+
 
 
 ## My Learning Outcomes
