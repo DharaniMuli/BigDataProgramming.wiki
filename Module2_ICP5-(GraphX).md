@@ -3,7 +3,7 @@
 ### Configurations/ steps followed:
 **_`1. Download first 3 packages in jar from below link.`_**
 
-![](https://spark-packages.org/package/graphframes/graphframes)
+https://spark-packages.org/package/graphframes/graphframes
 
 Now copy and paste it in your spark jar folder.
 
@@ -29,6 +29,7 @@ Pyspark --packages  graphframes:graphframes:0.7.0-spark2.4-s_2.11
 
 ![](https://raw.githubusercontent.com/DharaniMuli/BigDataProgramming/master/Module_2/ICP_5/Images/5.PNG)
 
+_We can get the scala version when we run : spark-shell command_
 
 ![](https://raw.githubusercontent.com/DharaniMuli/BigDataProgramming/master/Module_2/ICP_5/Images/6.PNG)
 
@@ -38,12 +39,10 @@ Pyspark --packages  graphframes:graphframes:0.7.0-spark2.4-s_2.11
 ![](https://raw.githubusercontent.com/DharaniMuli/BigDataProgramming/master/Module_2/ICP_5/Images/7.PNG)
 
 
-_We can get the scala version when we run : spark-shell command_
-
 **_`4. Loaded given data, created data frames and executed few commands:`_**
 
 ## Part-1
-_**1. Import the data set as a csv file and create data frames directly on import than create graph out of the data frame created.**_
+_1. Import the data set as a csv file and create data frames directly on import than create graph out of the data frame created._
 
 
 ![](https://github.com/DharaniMuli/BigDataProgramming/blob/master/Module_2/ICP_5/Images/query/5.PNG)
