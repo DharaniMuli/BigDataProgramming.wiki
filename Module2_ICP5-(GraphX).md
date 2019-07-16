@@ -11,144 +11,78 @@ Now copy and paste it in your spark jar folder.
 
 Spark-shell -–packages graphframes:graphframes:0.6.0-spark2.3-s_2.11
 
-image1
+![](https://raw.githubusercontent.com/DharaniMuli/BigDataProgramming/master/Module_2/ICP_5/Images/1.PNG)
 
-image2
+![](https://raw.githubusercontent.com/DharaniMuli/BigDataProgramming/master/Module_2/ICP_5/Images/2.PNG)
+
+
 
 **_`2.Run below command for Pyspark`_**
 
 
 Pyspark --packages  graphframes:graphframes:0.7.0-spark2.4-s_2.11
 
-image 3
-image 4
+![](https://raw.githubusercontent.com/DharaniMuli/BigDataProgramming/master/Module_2/ICP_5/Images/3.PNG)
+
+![](https://raw.githubusercontent.com/DharaniMuli/BigDataProgramming/master/Module_2/ICP_5/Images/4.PNG)
+
+
+![](https://raw.githubusercontent.com/DharaniMuli/BigDataProgramming/master/Module_2/ICP_5/Images/5.PNG)
+
+
+![](https://raw.githubusercontent.com/DharaniMuli/BigDataProgramming/master/Module_2/ICP_5/Images/6.PNG)
 
 
 **_`3. I updated my build.sbt file with scala version and graphframes`_**
 
-image 6
+![](https://raw.githubusercontent.com/DharaniMuli/BigDataProgramming/master/Module_2/ICP_5/Images/7.PNG)
+
 
 _We can get the scala version when we run : spark-shell command_
 
-**_`4. Loaded given data, created dataframes and executed few commands:`_**
+**_`4. Loaded given data, created data frames and executed few commands:`_**
 
 ## Part-1
 _**1. Import the data set as a csv file and create data frames directly on import than create graph out of the data frame created.**_
 
-**Code:**
 
-![](https://raw.githubusercontent.com/DharaniMuli/BigDataProgramming/master/Module_2/ICP_1/Images/Filter.PNG)
-
-**Output:**
-
-![](https://raw.githubusercontent.com/DharaniMuli/BigDataProgramming/master/Module_2/ICP_1/Images/FilterOutput.PNG)
+![](https://github.com/DharaniMuli/BigDataProgramming/blob/master/Module_2/ICP_5/Images/query/5.PNG)
 
 
 _2. Concatenate chunks into list & convert to DataFrame._
 
+![](https://github.com/DharaniMuli/BigDataProgramming/blob/master/Module_2/ICP_5/Images/query/6.PNG)
 
-**Code:**
 
+_3. Remove Duplicates._
 
-![](https://raw.githubusercontent.com/DharaniMuli/BigDataProgramming/master/Module_2/ICP_1/Images/Sort.PNG)
+![](https://github.com/DharaniMuli/BigDataProgramming/blob/master/Module_2/ICP_5/Images/query/1.PNG)
 
 
-**Output:**
+_4. Create vertices, Name Columns and Output Dataframes._
 
-![](https://raw.githubusercontent.com/DharaniMuli/BigDataProgramming/master/Module_2/ICP_1/Images/SortOutput1.PNG)
 
-![](https://raw.githubusercontent.com/DharaniMuli/BigDataProgramming/master/Module_2/ICP_1/Images/SortOutput2.PNG)
+![](https://github.com/DharaniMuli/BigDataProgramming/blob/master/Module_2/ICP_5/Images/query/2.PNG)
 
 
-_4.Name Columns._
+_5.Vertex in-Degree and out-Degree._
 
-**Code:**
+![](https://github.com/DharaniMuli/BigDataProgramming/blob/master/Module_2/ICP_5/Images/query/3.PNG)
 
-![](https://raw.githubusercontent.com/DharaniMuli/BigDataProgramming/master/Module_2/ICP_1/Images/distinctcode.PNG)
 
-**Output:**
+_7.Apply the motif findings._
 
-![](https://raw.githubusercontent.com/DharaniMuli/BigDataProgramming/master/Module_2/ICP_1/Images/distinctoutput.PNG)
+![](https://github.com/DharaniMuli/BigDataProgramming/blob/master/Module_2/ICP_5/Images/query/7.PNG)
 
 
-_**5.Output DataFrame.**_
 
-**Code:**
+_**## Outputs:**_
 
+![](https://raw.githubusercontent.com/DharaniMuli/BigDataProgramming/master/Module_2/ICP_5/Images/r1.PNG)
 
-![](https://raw.githubusercontent.com/DharaniMuli/BigDataProgramming/master/Module_2/ICP_1/Images/Actions.PNG)
+![](https://raw.githubusercontent.com/DharaniMuli/BigDataProgramming/master/Module_2/ICP_5/Images/r2.PNG)
 
-
-**Output:**
-
-
-![](https://raw.githubusercontent.com/DharaniMuli/BigDataProgramming/master/Module_2/ICP_1/Images/ActionOutput.PNG)
-
-_6. Create vertices._
-
-
-**Code:**
-
-
-![](https://raw.githubusercontent.com/DharaniMuli/BigDataProgramming/master/Module_2/ICP_1/Images/Sort.PNG)
-
-
-**Output:**
-
-_7.Show some vertices._
-
-
-**Code:**
-
-
-![](https://raw.githubusercontent.com/DharaniMuli/BigDataProgramming/master/Module_2/ICP_1/Images/Sort.PNG)
-
-
-**Output:**
-
-_8.Show some edges._
-
-
-**Code:**
-
-
-![](https://raw.githubusercontent.com/DharaniMuli/BigDataProgramming/master/Module_2/ICP_1/Images/Sort.PNG)
-
-
-**Output:**
-
-_9.Vertex in-Degree._
-
-
-**Code:**
-
-
-![](https://raw.githubusercontent.com/DharaniMuli/BigDataProgramming/master/Module_2/ICP_1/Images/Sort.PNG)
-
-
-**Output:**
-
-_10.Vertex out-Degree._
-
-
-**Code:**
-
-
-![](https://raw.githubusercontent.com/DharaniMuli/BigDataProgramming/master/Module_2/ICP_1/Images/Sort.PNG)
-
-
-**Output:**
-
-_11.Apply the motif findings._
-
-
-**Code:**
-
-
-![](https://raw.githubusercontent.com/DharaniMuli/BigDataProgramming/master/Module_2/ICP_1/Images/Sort.PNG)
-
-
-**Output:**
+![](https://raw.githubusercontent.com/DharaniMuli/BigDataProgramming/master/Module_2/ICP_5/Images/r3.PNG)
 
 
 
