@@ -1,11 +1,5 @@
 # In Class Programming 5 for Module_2
 
-## Problem Statements:
-
-1. Write a spark program with an interesting use case using text data as the input and program should have at least Two Spark Transformations and Two Spark Actions.
-2. Secondary sorting is used to sort the values in the reducer phase. Take any input of your interest and perform secondary sorting on it.
-3. Bonus: Looking at the word count exampleabove, count the frequency of characters Implement the example using character count in the given input with MapReduce algorithm
-
 ### Configurations/ steps followed:
 **_`1. Download first 3 packages in jar from below link.`_**
 
@@ -33,14 +27,13 @@ image 4
 **_`3. I updated my build.sbt file with scala version and graphframes`_**
 
 image 6
-_We can get the scala version when we run : spark-shell command_
 
+_We can get the scala version when we run : spark-shell command_
 
 **_`4. Loaded given data, created dataframes and executed few commands:`_**
 
 ## Part-1
-_**1. Import the dataset as a csv file and create data framesdirectly on importthan create graph out of the data frame created.**_
-
+_**1. Import the data set as a csv file and create data frames directly on import than create graph out of the data frame created.**_
 
 **Code:**
 
