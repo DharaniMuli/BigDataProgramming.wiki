@@ -17,7 +17,7 @@ Spark-shell -–packages graphframes:graphframes:0.6.0-spark2.3-s_2.11
 
 
 
-**_`2.Run below command for Pyspark`_**
+**_`3.Run below command for Pyspark`_**
 
 
 Pyspark --packages  graphframes:graphframes:0.7.0-spark2.4-s_2.11
@@ -34,12 +34,12 @@ _We can get the scala version when we run : spark-shell command_
 ![](https://raw.githubusercontent.com/DharaniMuli/BigDataProgramming/master/Module_2/ICP_5/Images/6.PNG)
 
 
-**_`3. I updated my build.sbt file with scala version and graphframes`_**
+**_`4. I updated my build.sbt file with scala version and graphframes`_**
 
 ![](https://raw.githubusercontent.com/DharaniMuli/BigDataProgramming/master/Module_2/ICP_5/Images/7.PNG)
 
 
-**_`4. Loaded given data, created data frames and executed few commands:`_**
+**_`5. Loaded given data, created data frames and executed few commands:`_**
 
 ## Part-1
 _1. Import the data set as a csv file and create data frames directly on import than create graph out of the data frame created._
