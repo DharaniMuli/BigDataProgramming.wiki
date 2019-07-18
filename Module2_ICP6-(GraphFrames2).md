@@ -64,7 +64,7 @@
 
 **Input:**
 
-![](https://raw.githubusercontent.com/DharaniMuli/BigDataProgramming/master/Module_2/ICP_6/Images/bfs code.PNG)
+![](https://raw.githubusercontent.com/DharaniMuli/BigDataProgramming/master/Module_2/ICP_6/Images/bfscode.PNG)
 
 
 **Output:**
@@ -74,7 +74,7 @@
 
 ## My Learning Outcomes
 
-In todays's ICP I learned a new concept "graph frames" in spark. Basic commands on creation of data frames.
+Learned how to implement algorithm using Graphframes. Implemented BFS, Shortest path algorithm, Triangle count and Page Ranking.
 
 ## Team:
 * Dharani Muli
@@ -87,7 +87,7 @@ In todays's ICP I learned a new concept "graph frames" in spark. Basic commands 
 
 ## References:
 
-* https://spark.apache.org/docs/latest/graphx-programming-guide.html *http://www.sparktutorials.net/Analyzing+Flight+Data%3A+A+Gentle+Introduction+to+GraphX+in+Sparkhttp://www.sparktutorials.net/Analyzing+Flight+Data%3A+A+Gentle+Introduction+to+GraphX+in+Spark
+* https://spark.apache.org/docs/latest/graphx-programming-guide.html 
 * https://mapr.com/blog/how-get-started-using-apache-spark-graphx-scala/
 * https://www.edureka.co/blog/spark-graphx/
 * https://graphframes.github.io/user-guide.html
