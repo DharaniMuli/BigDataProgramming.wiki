@@ -33,7 +33,7 @@
 
 **Output:**
 
-![](https://raw.githubusercontent.com/DharaniMuli/BigDataProgramming/master/Module_2/ICP_6/Images/load.PNG)
+![](https://raw.githubusercontent.com/DharaniMuli/BigDataProgramming/master/Module_2/ICP_6/Images/shortestresult.PNG)
 
 
 **_`4.Apply Page Rank algorithm on the dataset. `_**
@@ -69,7 +69,7 @@
 
 **Output:**
 
-![](https://raw.githubusercontent.com/DharaniMuli/BigDataProgramming/master/Module_2/ICP_6/Images/pagerankingresult.PNG)
+![](https://raw.githubusercontent.com/DharaniMuli/BigDataProgramming/master/Module_2/ICP_6/Images/bfsresult.PNG)
 
 
 ## My Learning Outcomes
