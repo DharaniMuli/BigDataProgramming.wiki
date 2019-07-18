@@ -1,0 +1,63 @@
+# Team ID :  7
+* Member 1 : Dharani Muli (class ID:17)
+* Member 2 : Chakra Pavan Kumar Kota (class ID:12)
+* Member 3 : Teja Devarapalli (class ID:33)
+
+
+## Introduction
+Main aim for this lab assignment is to understand the concepts of SparkDataframes, SparkStreaming and SparkGraphx and implement the techniques on the real time datasets given.
+
+Find our links below:
+*  Source Code: [Click Here](https://github.com/DharaniMuli/BigDataProgramming/tree/master/Module_2/LAB-2)
+*  Video Link : [Click Here](https://www.youtube.com/watch?v=O_rDdNsNYtU&feature=youtu.be)
+
+# Part-4
+
+## Objective: Implement Page Ranking algorithm using spark GraphFrames.
+
+### Configurations/ steps followed:
+**_`1. Download first 3 packages in jar from below link.`_**
+
+https://spark-packages.org/package/graphframes/graphframes
+
+Now copy and paste it in your spark jar folder.
+
+**_`2.Run below command for Scala`_**
+
+Spark-shell -–packages graphframes:graphframes:0.6.0-spark2.3-s_2.11
+
+![](https://raw.githubusercontent.com/DharaniMuli/BigDataProgramming/master/Module_2/ICP_5/Images/1.PNG)
+
+![](https://raw.githubusercontent.com/DharaniMuli/BigDataProgramming/master/Module_2/ICP_5/Images/2.PNG)
+
+_We can get the scala version when we run : spark-shell command_
+
+![](https://raw.githubusercontent.com/DharaniMuli/BigDataProgramming/master/Module_2/ICP_5/Images/6.PNG)
+
+
+**_`4. I updated my build.sbt file with scala version and graphframes`_**
+
+![](https://raw.githubusercontent.com/DharaniMuli/BigDataProgramming/master/Module_2/ICP_5/Images/7.PNG)
+
+### Steps Followed:
+1. Import the dataset as a csv file and create data frames directly on import than create graph out of the data frame created.
+
+![](https://raw.githubusercontent.com/DharaniMuli/BigDataProgramming/master/Module_2/LAB-2/Images/Part4/1.PNG)
+
+
+1. Created Vertices and Edges by analyzing the given loaded data.
+
+![](https://raw.githubusercontent.com/DharaniMuli/BigDataProgramming/master/Module_2/LAB-2/Images/Part4/2.PNG)
+
+1. Implemennted Page Ranking using predefined fucntions available in the Graphframes.
+
+**Input**
+
+![](https://raw.githubusercontent.com/DharaniMuli/BigDataProgramming/master/Module_2/LAB-2/Images/Part4/4.PNG)
+
+**Output**
+
+![](https://raw.githubusercontent.com/DharaniMuli/BigDataProgramming/master/Module_2/LAB-2/Images/Part4/3.PNG)
+
+### Importance of choosing Graphframes on the given dataset:
+It is one of the power techniques in Spark which gives the ranking of each vertices in the graph by determining which vertexes have the most edges.It is a wonderful technique which can be applied on any type of graph with in few steps of code.
