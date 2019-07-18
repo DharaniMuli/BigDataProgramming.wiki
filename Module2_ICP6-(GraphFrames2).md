@@ -45,7 +45,7 @@
 
 **Output:**
 
-![](https://raw.githubusercontent.com/DharaniMuli/BigDataProgramming/master/Module_2/ICP_6/Images/pagerankingresult.jpg)
+![](https://raw.githubusercontent.com/DharaniMuli/BigDataProgramming/master/Module_2/ICP_6/Images/pagerankingresult.PNG)
 
 
 **_`5. Save graphs generated to a file:`_**
