@@ -19,25 +19,37 @@ Find our links below:
 1. Created a new twitter App
 2. Generated access token from the newly created app (_As I should not disclose my access to the public I marked it red_)
 
-access token image
+![](https://raw.githubusercontent.com/DharaniMuli/BigDataProgramming/master/Module_2/LAB-2/Images/Part2/accesstoken.PNG)
 
-3. Create "" file and replaced below code with my access token.
+3. Create "StreamingTweetsClient.py" file and placed my access token into pyspark code.
 
-4. Created a function that takes streaming twitters and extracts the tweets’ text from the whole tweets’ JSON object. After that, it sends every tweet to Spark Streaming instance (will be discussed later) through a TCP connection.
+![](https://raw.githubusercontent.com/DharaniMuli/BigDataProgramming/master/Module_2/LAB-2/Images/Part2/4.png)
+
+![](https://raw.githubusercontent.com/DharaniMuli/BigDataProgramming/master/Module_2/LAB-2/Images/Part2/1.png)
 
 
-5. Created app host socket connection. Configured IP with the localhost and port number with "".
+
+4. Created app host socket connection. Configured IP with the localhost and port number with "9009".
+
+![](https://raw.githubusercontent.com/DharaniMuli/BigDataProgramming/master/Module_2/LAB-2/Images/Part2/5.png)
 
 
+5. Created a function that takes streaming twitters and extracts the tweets’ text from the whole tweets’ JSON object. After that, it sends every tweet to Spark Streaming instance (will be discussed later) through a TCP connection.
 6. Then created spark context and streaming context which will do the transformation on all streams received every two seconds.
+7.  Sum all the newly getting values for each hashtag and add them to the total_sum that is the sum across all the batches and save the data into tags_totals RDD.
 
-7. Created Dataframes.
+![](https://raw.githubusercontent.com/DharaniMuli/BigDataProgramming/master/Module_2/LAB-2/Images/Part2/2.png)
 
-
-8.  Sum all the newly getting values for each hashtag and add them to the total_sum that is the sum across all the batches and save the data into tags_totals RDD.
+![](https://raw.githubusercontent.com/DharaniMuli/BigDataProgramming/master/Module_2/LAB-2/Images/Part2/3.png)
 
 
 ### **Output:**
+
+![](https://raw.githubusercontent.com/DharaniMuli/BigDataProgramming/master/Module_2/LAB-2/Images/Part2/6.png)
+
+
+![](https://raw.githubusercontent.com/DharaniMuli/BigDataProgramming/master/Module_2/LAB-2/Images/Part2/6.png)
+
 
 ***
 
