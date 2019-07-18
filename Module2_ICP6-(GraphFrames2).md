@@ -28,12 +28,12 @@
 
 **Input:**
 
-![](https://raw.githubusercontent.com/DharaniMuli/BigDataProgramming/master/Module_2/ICP_6/Images/shortestcode.PNG)
+![](https://raw.githubusercontent.com/DharaniMuli/BigDataProgramming/master/Module_2/ICP_6/Images/shortestcode.jpg)
 
 
 **Output:**
 
-![](https://raw.githubusercontent.com/DharaniMuli/BigDataProgramming/master/Module_2/ICP_6/Images/shortestresult.PNG)
+![](https://raw.githubusercontent.com/DharaniMuli/BigDataProgramming/master/Module_2/ICP_6/Images/shortestresult.jpg)
 
 
 **_`4.Apply Page Rank algorithm on the dataset. `_**
@@ -45,7 +45,7 @@
 
 **Output:**
 
-![](https://raw.githubusercontent.com/DharaniMuli/BigDataProgramming/master/Module_2/ICP_6/Images/pagerankingresult.PNG)
+![](https://raw.githubusercontent.com/DharaniMuli/BigDataProgramming/master/Module_2/ICP_6/Images/pagerankingresult.jpg)
 
 
 **_`5. Save graphs generated to a file:`_**
