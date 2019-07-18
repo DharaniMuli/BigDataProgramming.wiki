@@ -69,7 +69,7 @@
 
 **Output:**
 
-![](https://raw.githubusercontent.com/DharaniMuli/BigDataProgramming/master/Module_2/ICP_6/Images/load.PNG)
+![](https://raw.githubusercontent.com/DharaniMuli/BigDataProgramming/master/Module_2/ICP_6/Images/pagerankingresult.PNG)
 
 
 ## My Learning Outcomes
