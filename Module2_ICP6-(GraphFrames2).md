@@ -82,7 +82,7 @@ Learned how to implement algorithm using Graphframes. Implemented BFS, Shortest 
 * Teja Devarapalli
 
 ## Wiki Links:
-* https://github.com/pavankotas/BigDataProgramming/wiki/Module2_Icp5
+* https://github.com/pavankotas/BigDataProgramming/wiki/Module2_ICP6-(GraphFrames2)
 * https://github.com/Tejadevarapalli/bigdataprogramming/wiki/Module2_ICP6
 
 ## References:
