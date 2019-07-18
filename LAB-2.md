@@ -48,7 +48,7 @@ Find our links below:
 ![](https://raw.githubusercontent.com/DharaniMuli/BigDataProgramming/master/Module_2/LAB-2/Images/Part2/6.png)
 
 
-![](https://raw.githubusercontent.com/DharaniMuli/BigDataProgramming/master/Module_2/LAB-2/Images/Part2/6.png)
+![](https://raw.githubusercontent.com/DharaniMuli/BigDataProgramming/master/Module_2/LAB-2/Images/Part2/7.png)
 
 
 ***
