@@ -11,6 +11,36 @@ Find our links below:
 *  Source Code: [Click Here](https://github.com/DharaniMuli/BigDataProgramming/tree/master/Module_2/LAB-2)
 *  Video Link : [Click Here](https://www.youtube.com/watch?v=O_rDdNsNYtU&feature=youtu.be)
 
+# Part-3
+
+## Objective:
+
+### Steps Followed
+1. Created a new twitter App
+2. Generated access token from the newly created app (_As I should not disclose my access to the public I marked it red_)
+
+access token image
+
+3. Create "" file and replaced below code with my access token.
+
+4. Created a function that takes streaming twitters and extracts the tweets’ text from the whole tweets’ JSON object. After that, it sends every tweet to Spark Streaming instance (will be discussed later) through a TCP connection.
+
+
+5. Created app host socket connection. Configured IP with the localhost and port number with "".
+
+
+6. Then created spark context and streaming context which will do the transformation on all streams received every two seconds.
+
+7. Created Dataframes.
+
+
+8.  Sum all the newly getting values for each hashtag and add them to the total_sum that is the sum across all the batches and save the data into tags_totals RDD.
+
+
+### **Output:**
+
+***
+
 # Part-4
 
 ## Objective: Implement Page Ranking algorithm using spark GraphFrames.
@@ -61,3 +91,7 @@ _We can get the scala version when we run : spark-shell command_
 
 ### Importance of choosing Graphframes on the given dataset:
 It is one of the power techniques in Spark which gives the ranking of each vertices in the graph by determining which vertexes have the most edges.It is a wonderful technique which can be applied on any type of graph with in few steps of code.
+
+
+Referenes:
+* https://www.toptal.com/apache/apache-spark-streaming-twitter
