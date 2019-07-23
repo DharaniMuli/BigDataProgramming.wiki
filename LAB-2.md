@@ -40,9 +40,10 @@ _**Output:**_
 ## Objective:
 * A.) Create  a  Spark  DataFrame  using  one  of  datasets and try  to  use  all  different StructType.
 
+**Image
 
 ### B.) Perform   10   intuitive   questions   in   Dataset   (e.g.:   pattern   recognition,   topic discussion, most important terms, etc.). Use your innovation to think out of box. 
-Query 
+ 
 
 **Query 1:**
 
