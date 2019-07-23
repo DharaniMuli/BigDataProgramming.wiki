@@ -11,6 +11,66 @@ Find our links below:
 *  Source Code: [Click Here](https://github.com/DharaniMuli/BigDataProgramming/tree/master/Module_2/LAB-2)
 *  Video Link : [Click Here](https://www.youtube.com/watch?v=O_rDdNsNYtU&feature=youtu.be)
 
+# Part-2
+
+## Objective:
+* A.) Create  a  Spark  DataFrame  using  one  of  datasets and try  to  use  all  different StructType.
+* B.) Perform   10   intuitive   questions   in   Dataset   (e.g.:   pattern   recognition,   topic discussion, most important terms, etc.). Use your innovation to think out of box. 
+* C.) Perform any 5 queries in Spark RDD’s and Spark Data Frames. Compare the results
+
+### Spark RDD: Created RDD's and performed 5 queries.
+
+**Query 1:**
+
+**Result 1:**
+
+**Query 2:**
+
+**Result 2:**
+
+**Query 3:**
+
+**Result 3:**
+
+**Query 4:**
+
+**Result 4:**
+
+**Query 5:**
+
+**Result 5:**
+
+**Query 6:**
+
+**Result 6:**
+
+### Spark DataFrames: Created Dataframes and performed 5 queries.
+
+**Query 1:**
+
+**Result 1:**
+
+**Query 2:**
+
+**Result 2:**
+
+**Query 3:**
+
+**Result 3:**
+
+**Query 4:**
+
+**Result 4:**
+
+**Query 5:**
+
+**Result 5:**
+
+**Query 6:**
+
+**Result 6:**
+
+
 # Part-3
 
 ## Objective:
