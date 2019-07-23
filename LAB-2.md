@@ -51,7 +51,7 @@ _**Output:**_
 
 
 **Result 1:**
-![](https://github.com/DharaniMuli/BigDataProgramming/blob/master/Module_2/LAB-2/Images/Part2/New%20folder/1.JPG)
+![](https://github.com/DharaniMuli/BigDataProgramming/blob/master/Module_2/LAB-2/Images/Part2/New%20folder/1.png)
 
 **Query 2:**
 
@@ -60,14 +60,14 @@ _**Output:**_
       "Main_category,state ").show()
 
 **Result 2:**
-![](https://github.com/DharaniMuli/BigDataProgramming/blob/master/Module_2/LAB-2/Images/Part2/New%20folder/2.JPG)
+![](https://github.com/DharaniMuli/BigDataProgramming/blob/master/Module_2/LAB-2/Images/Part2/New%20folder/2.png)
 
 **Query 3:**
 spark.sql("select Main_category,deadline,cast(launched as date) Launched,datediff(deadline,cast(launched as date)) days" +
    " from kickstarter").show()
 
 **Result 3:**
-![](https://github.com/DharaniMuli/BigDataProgramming/blob/master/Module_2/LAB-2/Images/Part2/New%20folder/3.JPG)
+![](https://github.com/DharaniMuli/BigDataProgramming/blob/master/Module_2/LAB-2/Images/Part2/New%20folder/3.png)
 
 **Query 4:**
 
@@ -75,21 +75,21 @@ spark.sql("select category,Main_category,currency from kickstarter " +
       "where currency like '%___%' group by category,Main_category,currency" ).show()
 
 **Result 4:**
-![](https://github.com/DharaniMuli/BigDataProgramming/blob/master/Module_2/LAB-2/Images/Part2/New%20folder/4.JPG)
+![](https://github.com/DharaniMuli/BigDataProgramming/blob/master/Module_2/LAB-2/Images/Part2/New%20folder/4.png)
 
 **Query 5:**
 spark.sql("select name,goal,usd_goal_real " +
        "from kickstarter where cast((usd_pledged-usd_pledged_real) as int)=0 ").show()
 
 **Result 5:**
-![](https://github.com/DharaniMuli/BigDataProgramming/blob/master/Module_2/LAB-2/Images/Part2/New%20folder/5.JPG)
+![](https://github.com/DharaniMuli/BigDataProgramming/blob/master/Module_2/LAB-2/Images/Part2/New%20folder/5.png)
 
 **Query 6:**
 spark.sql("select  name,category,currency,usd_pledged_real from kickstarter " +
       "where cast(usd_pledged_real as int)=0  ").show()
 
 **Result 6:**
-![](https://github.com/DharaniMuli/BigDataProgramming/blob/master/Module_2/LAB-2/Images/Part2/New%20folder/6.JPG)
+![](https://github.com/DharaniMuli/BigDataProgramming/blob/master/Module_2/LAB-2/Images/Part2/New%20folder/6.png)
 
 **Query 7:**
 spark.sql("select name,category,currency,goal from kickstarter " +
@@ -97,20 +97,20 @@ spark.sql("select name,category,currency,goal from kickstarter " +
 
 
 **Result 7:**
-![](https://github.com/DharaniMuli/BigDataProgramming/blob/master/Module_2/LAB-2/Images/Part2/New%20folder/7.JPG)
+![](https://github.com/DharaniMuli/BigDataProgramming/blob/master/Module_2/LAB-2/Images/Part2/New%20folder/7.png)
 
 **Query 8:**
 
 spark.sql("select category,main_category,backers from kickstarter where backers between 0 and 100").show()
 
 **Result 8:**
-![](https://github.com/DharaniMuli/BigDataProgramming/blob/master/Module_2/LAB-2/Images/Part2/New%20folder/8.JPG)
+![](https://github.com/DharaniMuli/BigDataProgramming/blob/master/Module_2/LAB-2/Images/Part2/New%20folder/8.png)
 
 **Query 9:**
 spark.sql("select category,country,count(*) from kickstarter group by category,country").show()
 
 **Result 9:**
-![](https://github.com/DharaniMuli/BigDataProgramming/blob/master/Module_2/LAB-2/Images/Part2/New%20folder/9.JPG)
+![](https://github.com/DharaniMuli/BigDataProgramming/blob/master/Module_2/LAB-2/Images/Part2/New%20folder/9.png)
 
 **Query 10:**
 
@@ -118,7 +118,7 @@ spark.sql("select id,name,category from kickstarter where " +
       "  cast(usd_pledged_real as int)=0").show()
 
 **Result 10:**
-![](https://github.com/DharaniMuli/BigDataProgramming/blob/master/Module_2/LAB-2/Images/Part2/New%20folder/10.JPG)
+![](https://github.com/DharaniMuli/BigDataProgramming/blob/master/Module_2/LAB-2/Images/Part2/New%20folder/10.png)
 ### C.) Perform any 5 queries in Spark RDD’s and Spark Data Frames. Compare the results
 
 ### Spark RDD: Created RDD's and performed 5 queries.
