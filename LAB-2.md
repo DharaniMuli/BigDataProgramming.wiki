@@ -332,6 +332,14 @@ _We can get the scala version when we run : spark-shell command_
 ### Importance of choosing Graphframes on the given dataset:
 It is one of the power techniques in Spark which gives the ranking of each vertices in the graph by determining which vertexes have the most edges.It is a wonderful technique which can be applied on any type of graph with in few steps of code.
 
+## Contributions
 
-Referenes:
+
+## Referenes:
 * https://www.toptal.com/apache/apache-spark-streaming-twitter
+* https://umkc.app.box.com/s/w3kjvikyxm7nerkp75sdnqfvnj7rhs50
+* https://snap.stanford.edu/data/egonets-Facebook.html
+* https://www.kaggle.com/abecklas/fifa-world-cup#WorldCupMatches.csv
+* https://www.kaggle.com/kemical/kickstarter-projects
+* https://www.linkedin.com/pulse/apache-spark-streaming-twitter-python-laurent-weichberger/
+* https://github.com/stefanobaghino/spark-twitter-stream-example
