@@ -30,6 +30,7 @@ Find our links below:
 
 
 **Query 2:**
+
 ![](https://raw.githubusercontent.com/DharaniMuli/BigDataProgramming/master/Module_2/LAB-2/Images/Part2/RDD/q2.PNG)
 
 **Result 2:**
@@ -43,6 +44,8 @@ Find our links below:
 
 
 **Result 3:**
+
+
 ![](https://raw.githubusercontent.com/DharaniMuli/BigDataProgramming/master/Module_2/LAB-2/Images/Part2/RDD/r3.PNG)
 
 
@@ -52,22 +55,35 @@ Find our links below:
 
 
 **Result 4:**
+
+
 ![](https://raw.githubusercontent.com/DharaniMuli/BigDataProgramming/master/Module_2/LAB-2/Images/Part2/RDD/r4.PNG)
 
 
 **Query 5:**
+
+
 ![](https://raw.githubusercontent.com/DharaniMuli/BigDataProgramming/master/Module_2/LAB-2/Images/Part2/RDD/q5.PNG)
 
 
+![](https://raw.githubusercontent.com/DharaniMuli/BigDataProgramming/master/Module_2/LAB-2/Images/Part2/RDD/q52.PNG)
+
+
+
 **Result 5:**
+
+
 ![](https://raw.githubusercontent.com/DharaniMuli/BigDataProgramming/master/Module_2/LAB-2/Images/Part2/RDD/r5.PNG)
 
 
 **Query 6:**
+
+
 ![](https://raw.githubusercontent.com/DharaniMuli/BigDataProgramming/master/Module_2/LAB-2/Images/Part2/RDD/q6.PNG)
 
 
 **Result 6:**
+
 ![](https://raw.githubusercontent.com/DharaniMuli/BigDataProgramming/master/Module_2/LAB-2/Images/Part2/RDD/r6.PNG)
 
 
