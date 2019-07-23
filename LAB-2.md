@@ -22,27 +22,54 @@ Find our links below:
 
 **Query 1:**
 
+![](https://raw.githubusercontent.com/DharaniMuli/BigDataProgramming/master/Module_2/LAB-2/Images/Part2/RDD/q1.PNG)
+
 **Result 1:**
 
+![](https://raw.githubusercontent.com/DharaniMuli/BigDataProgramming/master/Module_2/LAB-2/Images/Part2/RDD/r1.PNG)
+
+
 **Query 2:**
+![](https://raw.githubusercontent.com/DharaniMuli/BigDataProgramming/master/Module_2/LAB-2/Images/Part2/RDD/q2.PNG)
 
 **Result 2:**
 
+![](https://raw.githubusercontent.com/DharaniMuli/BigDataProgramming/master/Module_2/LAB-2/Images/Part2/RDD/r2.PNG)
+
+
 **Query 3:**
 
+![](https://raw.githubusercontent.com/DharaniMuli/BigDataProgramming/master/Module_2/LAB-2/Images/Part2/RDD/q3.PNG)
+
+
 **Result 3:**
+![](https://raw.githubusercontent.com/DharaniMuli/BigDataProgramming/master/Module_2/LAB-2/Images/Part2/RDD/r3.PNG)
+
 
 **Query 4:**
 
+![](https://raw.githubusercontent.com/DharaniMuli/BigDataProgramming/master/Module_2/LAB-2/Images/Part2/RDD/q4.PNG)
+
+
 **Result 4:**
+![](https://raw.githubusercontent.com/DharaniMuli/BigDataProgramming/master/Module_2/LAB-2/Images/Part2/RDD/r4.PNG)
+
 
 **Query 5:**
+![](https://raw.githubusercontent.com/DharaniMuli/BigDataProgramming/master/Module_2/LAB-2/Images/Part2/RDD/q5.PNG)
+
 
 **Result 5:**
+![](https://raw.githubusercontent.com/DharaniMuli/BigDataProgramming/master/Module_2/LAB-2/Images/Part2/RDD/r5.PNG)
+
 
 **Query 6:**
+![](https://raw.githubusercontent.com/DharaniMuli/BigDataProgramming/master/Module_2/LAB-2/Images/Part2/RDD/q6.PNG)
+
 
 **Result 6:**
+![](https://raw.githubusercontent.com/DharaniMuli/BigDataProgramming/master/Module_2/LAB-2/Images/Part2/RDD/r6.PNG)
+
 
 ### Spark DataFrames: Created Dataframes and performed 5 queries.
 
