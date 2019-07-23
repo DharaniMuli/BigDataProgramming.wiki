@@ -39,8 +39,71 @@ _**Output:**_
 
 ## Objective:
 * A.) Create  a  Spark  DataFrame  using  one  of  datasets and try  to  use  all  different StructType.
-* B.) Perform   10   intuitive   questions   in   Dataset   (e.g.:   pattern   recognition,   topic discussion, most important terms, etc.). Use your innovation to think out of box. 
-* C.) Perform any 5 queries in Spark RDD’s and Spark Data Frames. Compare the results
+
+
+### B.) Perform   10   intuitive   questions   in   Dataset   (e.g.:   pattern   recognition,   topic discussion, most important terms, etc.). Use your innovation to think out of box. 
+Query 
+
+**Query 1:**
+
+
+**Result 1:**
+
+
+**Query 2:**
+
+
+**Result 2:**
+
+
+**Query 3:**
+
+
+**Result 3:**
+
+
+**Query 4:**
+
+
+**Result 4:**
+
+
+**Query 5:**
+
+
+**Result 5:**
+
+
+**Query 6:**
+
+
+**Result 6:**
+
+
+**Query 7:**
+
+
+**Result 7:**
+
+
+**Query 8:**
+
+
+**Result 8:**
+
+
+**Query 9:**
+
+
+**Result 9:**
+
+
+**Query 10:**
+
+
+**Result 10:**
+
+### C.) Perform any 5 queries in Spark RDD’s and Spark Data Frames. Compare the results
 
 ### Spark RDD: Created RDD's and performed 5 queries.
 
