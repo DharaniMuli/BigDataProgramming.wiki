@@ -40,70 +40,85 @@ _**Output:**_
 ## Objective:
 * A.) Create  a  Spark  DataFrame  using  one  of  datasets and try  to  use  all  different StructType.
 
-**Image
+**Image**
+![](https://github.com/DharaniMuli/BigDataProgramming/blob/master/Module_2/LAB-2/Images/Part2/New%20folder/0.JPG)
 
 ### B.) Perform   10   intuitive   questions   in   Dataset   (e.g.:   pattern   recognition,   topic discussion, most important terms, etc.). Use your innovation to think out of box. 
  
 
 **Query 1:**
+    spark.sql("select category,Main_category,currency,count(*) count from kickstarter group by category,Main_category,currency").show()
 
 
 **Result 1:**
-
+![](https://github.com/DharaniMuli/BigDataProgramming/blob/master/Module_2/LAB-2/Images/Part2/New%20folder/1.JPG)
 
 **Query 2:**
 
+   spark.sql("select Main_category,state,count(*) Count from kickstarter where state='successful'" +
+     "group by " +
+      "Main_category,state ").show()
 
 **Result 2:**
-
+![](https://github.com/DharaniMuli/BigDataProgramming/blob/master/Module_2/LAB-2/Images/Part2/New%20folder/2.JPG)
 
 **Query 3:**
-
+spark.sql("select Main_category,deadline,cast(launched as date) Launched,datediff(deadline,cast(launched as date)) days" +
+   " from kickstarter").show()
 
 **Result 3:**
-
+![](https://github.com/DharaniMuli/BigDataProgramming/blob/master/Module_2/LAB-2/Images/Part2/New%20folder/3.JPG)
 
 **Query 4:**
 
+spark.sql("select category,Main_category,currency from kickstarter " +
+      "where currency like '%___%' group by category,Main_category,currency" ).show()
 
 **Result 4:**
-
+![](https://github.com/DharaniMuli/BigDataProgramming/blob/master/Module_2/LAB-2/Images/Part2/New%20folder/4.JPG)
 
 **Query 5:**
-
+spark.sql("select name,goal,usd_goal_real " +
+       "from kickstarter where cast((usd_pledged-usd_pledged_real) as int)=0 ").show()
 
 **Result 5:**
-
+![](https://github.com/DharaniMuli/BigDataProgramming/blob/master/Module_2/LAB-2/Images/Part2/New%20folder/5.JPG)
 
 **Query 6:**
-
+spark.sql("select  name,category,currency,usd_pledged_real from kickstarter " +
+      "where cast(usd_pledged_real as int)=0  ").show()
 
 **Result 6:**
-
+![](https://github.com/DharaniMuli/BigDataProgramming/blob/master/Module_2/LAB-2/Images/Part2/New%20folder/6.JPG)
 
 **Query 7:**
+spark.sql("select name,category,currency,goal from kickstarter " +
+      "where category like '%Film%'").show()
 
 
 **Result 7:**
-
+![](https://github.com/DharaniMuli/BigDataProgramming/blob/master/Module_2/LAB-2/Images/Part2/New%20folder/7.JPG)
 
 **Query 8:**
 
+spark.sql("select category,main_category,backers from kickstarter where backers between 0 and 100").show()
 
 **Result 8:**
-
+![](https://github.com/DharaniMuli/BigDataProgramming/blob/master/Module_2/LAB-2/Images/Part2/New%20folder/8.JPG)
 
 **Query 9:**
-
+spark.sql("select category,country,count(*) from kickstarter group by category,country").show()
 
 **Result 9:**
-
+![](https://github.com/DharaniMuli/BigDataProgramming/blob/master/Module_2/LAB-2/Images/Part2/New%20folder/9.JPG)
 
 **Query 10:**
 
+spark.sql("select id,name,category from kickstarter where " +
+      "  cast(usd_pledged_real as int)=0").show()
 
 **Result 10:**
-
+![](https://github.com/DharaniMuli/BigDataProgramming/blob/master/Module_2/LAB-2/Images/Part2/New%20folder/10.JPG)
 ### C.) Perform any 5 queries in Spark RDD’s and Spark Data Frames. Compare the results
 
 ### Spark RDD: Created RDD's and performed 5 queries.
