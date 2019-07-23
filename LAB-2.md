@@ -367,7 +367,7 @@ We as a team collaborated well in documenting this wiki.  The division for this 
 
 
 
-## Referenes:
+## References:
 * https://www.toptal.com/apache/apache-spark-streaming-twitter
 * https://umkc.app.box.com/s/w3kjvikyxm7nerkp75sdnqfvnj7rhs50
 * https://snap.stanford.edu/data/egonets-Facebook.html
