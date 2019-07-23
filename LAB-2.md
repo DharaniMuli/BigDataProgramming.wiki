@@ -9,7 +9,7 @@ Main aim for this lab assignment is to understand the concepts of SparkDataframe
 
 Find our links below:
 *  Source Code: [Click Here](https://github.com/DharaniMuli/BigDataProgramming/tree/master/Module_2/LAB-2)
-*  Video Link : [Click Here](https://www.youtube.com/watch?v=O_rDdNsNYtU&feature=youtu.be)
+*  Video Link : [Click Here](https://www.loom.com/share/62a94719849144b78d5d806bbfd46747)
 
 # Part-1
 
