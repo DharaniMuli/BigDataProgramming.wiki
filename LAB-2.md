@@ -91,27 +91,64 @@ Find our links below:
 
 **Query 1:**
 
+![](https://raw.githubusercontent.com/DharaniMuli/BigDataProgramming/master/Module_2/LAB-2/Images/Part2/Dataframes/Q1.PNG)
+
 **Result 1:**
+
+![](https://raw.githubusercontent.com/DharaniMuli/BigDataProgramming/master/Module_2/LAB-2/Images/Part2/Dataframes/r1.PNG)
+
 
 **Query 2:**
 
+![](https://raw.githubusercontent.com/DharaniMuli/BigDataProgramming/master/Module_2/LAB-2/Images/Part2/Dataframes/Q2.PNG)
+
+
 **Result 2:**
+
+
+![](https://raw.githubusercontent.com/DharaniMuli/BigDataProgramming/master/Module_2/LAB-2/Images/Part2/Dataframes/r2.PNG)
+
 
 **Query 3:**
 
+![](https://raw.githubusercontent.com/DharaniMuli/BigDataProgramming/master/Module_2/LAB-2/Images/Part2/Dataframes/q3.PNG)
+
+
 **Result 3:**
+
+![](https://raw.githubusercontent.com/DharaniMuli/BigDataProgramming/master/Module_2/LAB-2/Images/Part2/Dataframes/r3.PNG)
+
 
 **Query 4:**
 
+
+![](https://raw.githubusercontent.com/DharaniMuli/BigDataProgramming/master/Module_2/LAB-2/Images/Part2/Dataframes/q4.PNG)
+
+
 **Result 4:**
+
+![](https://raw.githubusercontent.com/DharaniMuli/BigDataProgramming/master/Module_2/LAB-2/Images/Part2/Dataframes/r4.PNG)
+
 
 **Query 5:**
 
+![](https://raw.githubusercontent.com/DharaniMuli/BigDataProgramming/master/Module_2/LAB-2/Images/Part2/Dataframes/q5.PNG)
+
+
 **Result 5:**
+
+![](https://raw.githubusercontent.com/DharaniMuli/BigDataProgramming/master/Module_2/LAB-2/Images/Part2/Dataframes/r5.PNG)
+
 
 **Query 6:**
 
+![](https://raw.githubusercontent.com/DharaniMuli/BigDataProgramming/master/Module_2/LAB-2/Images/Part2/Dataframes/q6.PNG)
+
+
 **Result 6:**
+
+![](https://raw.githubusercontent.com/DharaniMuli/BigDataProgramming/master/Module_2/LAB-2/Images/Part2/Dataframes/r6.PNG)
+
 
 
 # Part-3
