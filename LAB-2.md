@@ -13,9 +13,13 @@ Find our links below:
 
 # Part-1
 
-## Objective: Implement MapReduce algorithm for finding Facebook common friends problem and run the MapReduce job on Apache Spark.
+## Objective: 
 
-## Approach: First, take the input as discussed in the use case as "A -> B C D, B -> A C D E, C -> A B D E, D -> A B C E, E -> B C D" Then in map phase find the mutual friends of two people. Group them based on the mutual pair key and finally reduce them to get the mutual friends list.
+Implement MapReduce algorithm for finding Facebook common friends problem and run the MapReduce job on Apache Spark.
+
+## Approach: 
+
+First, take the input as discussed in the use case as "A -> B C D, B -> A C D E, C -> A B D E, D -> A B C E, E -> B C D" Then in map phase find the mutual friends of two people. Group them based on the mutual pair key and finally reduce them to get the mutual friends list.
 
 Create a mapper class as shown in the code snippet below. Each line of the input file is split based on "". Then its length is computed = 2, where the first part is source or base user and the rest of the split is considered as list of friends of the user. Then the keys are prepared as (A,B) or (B,A) based on the integer values of A & B in the input.
 
