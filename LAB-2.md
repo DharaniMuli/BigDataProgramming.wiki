@@ -347,7 +347,27 @@ _We can get the scala version when we run : spark-shell command_
 ### Importance of choosing Graphframes on the given dataset:
 It is one of the power techniques in Spark which gives the ranking of each vertices in the graph by determining which vertexes have the most edges.It is a wonderful technique which can be applied on any type of graph with in few steps of code.
 
-## Contributions
+# Contribution:
+
+In this lab, 3 of us collaborated in a professional way to complete the tasks.
+In the initial phase we had an internal meeting to divide the tasks among us and also planned to have followups.
+3 of us sat together and discussed the problems and came out with algorithms. With careful observations and considerations we have come up with best of the 3 algorithms.
+Intuitive Queries for DataFrames and Spark SQL is implemented in a round robin way among us.
+ 
+Word-Count on Twitter Streaming Data using Spark is one of the interesting task and three of us put equal efforts in getting the output
+
+
+Finally, we implemented Graphx for below task 
+a.Perform Page Rank
+b.State importance of using graphx on the chosen dataset.
+
+The task division for this was done as follows:
+Dharani Muli 30%
+Teja Devarapalli 30%
+Pavan Kota 40%
+
+We as a team collaborated well in documenting this wiki.  The division for this is done equally. Everyone in the team has 1/3rd contribution to the documentation of wiki.
+
 
 
 ## Referenes:
