@@ -361,10 +361,7 @@ Finally, we implemented Graphx for below task
 a.Perform Page Rank
 b.State importance of using graphx on the chosen dataset.
 
-The task division for this was done as follows:
-Dharani Muli 30%
-Teja Devarapalli 30%
-Pavan Kota 40%
+
 
 We as a team collaborated well in documenting this wiki.  The division for this is done equally. Everyone in the team has 1/3rd contribution to the documentation of wiki.
 
